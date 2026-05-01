@@ -1,0 +1,204 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ROLE_UTILISATEUR {
+  ADMIN
+  COOPERATIVE
+  GIE
+  ENTREPRISE
+  AGENT
+}
+
+enum STATUT_OFFRE {
+  BROUILLON
+  PUBLIEE
+  RESERVEE
+  TERMINEE
+  ANNULEE
+}
+
+enum STATUT_COMMANDE {
+  EN_ATTENTE
+  CONFIRMEE
+  PAYEE
+  LIVREE
+  ANNULEE
+}
+
+enum STATUT_TRANSACTION {
+  INITIEE
+  REUSSIE
+  ECHOUEE
+  REMBOURSEE
+}
+
+enum TYPE_CEREALE {
+  MIL
+  MAIS
+  SORGHO
+  RIZ
+  FONIO
+  NIEBE
+}
+
+model Utilisateur {
+  id                    String             @id @default(uuid()) @db.Uuid
+  nom                   String
+  telephone             String             @unique
+  email                 String?            @unique
+  mot_de_passe_hash     String
+  role                  ROLE_UTILISATEUR
+  actif                 Boolean            @default(true)
+  cree_le               DateTime           @default(now())
+  modifie_le            DateTime           @updatedAt
+  cooperative_id        String?            @db.Uuid
+  gie_id                String?            @db.Uuid
+  entreprise_id         String?            @db.Uuid
+  cooperative           Cooperative?       @relation(fields: [cooperative_id], references: [id])
+  gie                   Gie?               @relation(fields: [gie_id], references: [id])
+  entreprise            Entreprise?        @relation(fields: [entreprise_id], references: [id])
+  notifications         Notification[]
+  journaux_admin        JournalAdmin[]
+
+  @@index([telephone])
+  @@index([role])
+  @@map("UTILISATEUR")
+}
+
+model Cooperative {
+  id             String        @id @default(uuid()) @db.Uuid
+  nom            String        @unique
+  region         String
+  departement    String
+  telephone      String
+  cree_le        DateTime      @default(now())
+  utilisateurs   Utilisateur[]
+  gie            Gie[]
+
+  @@index([region])
+  @@map("COOPERATIVE")
+}
+
+model Gie {
+  id              String        @id @default(uuid()) @db.Uuid
+  nom             String
+  region          String
+  commune         String
+  cooperative_id  String?       @db.Uuid
+  cooperative     Cooperative?  @relation(fields: [cooperative_id], references: [id])
+  utilisateurs    Utilisateur[]
+  produits        Produit[]
+
+  @@unique([nom, commune])
+  @@index([region])
+  @@map("GIE")
+}
+
+model Entreprise {
+  id             String        @id @default(uuid()) @db.Uuid
+  nom            String        @unique
+  nif            String?       @unique
+  region         String
+  telephone      String
+  utilisateurs   Utilisateur[]
+  offres         Offre[]
+
+  @@index([region])
+  @@map("ENTREPRISE")
+}
+
+model Produit {
+  id               String       @id @default(uuid()) @db.Uuid
+  gie_id           String       @db.Uuid
+  gie              Gie          @relation(fields: [gie_id], references: [id])
+  nom              String
+  type_cereale     TYPE_CEREALE
+  qualite          String
+  quantite_kg      Decimal      @db.Decimal(12, 2)
+  prix_kg          Decimal      @db.Decimal(12, 2)
+  region_stock     String
+  disponible       Boolean      @default(true)
+  cree_le          DateTime     @default(now())
+  offres           Offre[]
+
+  @@index([type_cereale, region_stock])
+  @@map("PRODUIT")
+}
+
+model Offre {
+  id              String        @id @default(uuid()) @db.Uuid
+  entreprise_id   String        @db.Uuid
+  produit_id      String        @db.Uuid
+  entreprise      Entreprise    @relation(fields: [entreprise_id], references: [id])
+  produit         Produit       @relation(fields: [produit_id], references: [id])
+  quantite_kg     Decimal       @db.Decimal(12, 2)
+  prix_propose_kg Decimal       @db.Decimal(12, 2)
+  statut          STATUT_OFFRE  @default(PUBLIEE)
+  expire_le       DateTime?
+  commandes       Commande[]
+
+  @@index([statut])
+  @@map("OFFRE")
+}
+
+model Commande {
+  id             String           @id @default(uuid()) @db.Uuid
+  offre_id       String           @db.Uuid
+  offre          Offre            @relation(fields: [offre_id], references: [id])
+  reference      String           @unique
+  statut         STATUT_COMMANDE  @default(EN_ATTENTE)
+  montant_total  Decimal          @db.Decimal(14, 2)
+  cree_le        DateTime         @default(now())
+  transaction    Transaction?
+
+  @@index([statut])
+  @@map("COMMANDE")
+}
+
+model Transaction {
+  id                    String              @id @default(uuid()) @db.Uuid
+  commande_id           String              @unique @db.Uuid
+  commande              Commande            @relation(fields: [commande_id], references: [id])
+  fournisseur_paiement  String
+  reference_externe     String              @unique
+  statut                STATUT_TRANSACTION  @default(INITIEE)
+  montant               Decimal             @db.Decimal(14, 2)
+  signature_webhook     String?
+  cree_le               DateTime            @default(now())
+
+  @@index([statut])
+  @@map("TRANSACTION")
+}
+
+model Notification {
+  id              String       @id @default(uuid()) @db.Uuid
+  utilisateur_id  String       @db.Uuid
+  utilisateur     Utilisateur  @relation(fields: [utilisateur_id], references: [id])
+  titre           String
+  message         String
+  lu              Boolean      @default(false)
+  cree_le         DateTime     @default(now())
+
+  @@index([utilisateur_id, lu])
+  @@map("NOTIFICATION")
+}
+
+model JournalAdmin {
+  id              String       @id @default(uuid()) @db.Uuid
+  utilisateur_id  String       @db.Uuid
+  utilisateur     Utilisateur  @relation(fields: [utilisateur_id], references: [id])
+  action          String
+  adresse_ip      String?
+  details         Json?
+  cree_le         DateTime     @default(now())
+
+  @@index([action, cree_le])
+  @@map("JOURNAL_ADMIN")
+}
+

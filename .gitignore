@@ -1,0 +1,14 @@
+node_modules
+.next
+dist
+coverage
+.env
+.env.prod
+.env.local
+backend/generated
+backend/prisma/dev.db
+base_de_donnees/donnees
+infrastructure/dev/minio
+infrastructure/dev/postgres
+infrastructure/prod/secrets
+

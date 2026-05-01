@@ -1,0 +1,1953 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\thiaw\Céréalink SN\backend\.npmrc
+5 silly config load:file:C:\Users\thiaw\.npmrc
+6 silly config load:file:C:\Users\thiaw\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--ignore-scripts" "--no-audit" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\thiaw\Céréalink SN\backend\.npm-cache\_logs\2026-05-01T20_38_02_482Z-
+10 verbose logfile C:\Users\thiaw\Céréalink SN\backend\.npm-cache\_logs\2026-05-01T20_38_02_482Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+14 silly idealTree buildDeps
+15 silly reify moves {}
+16 silly packumentCache corgi:https://registry.npmjs.org/zod cache-miss
+17 silly packumentCache corgi:https://registry.npmjs.org/yocto-queue cache-miss
+18 silly packumentCache corgi:https://registry.npmjs.org/yaml cache-miss
+19 silly packumentCache corgi:https://registry.npmjs.org/yallist cache-miss
+20 silly packumentCache corgi:https://registry.npmjs.org/wrappy cache-miss
+21 silly packumentCache corgi:https://registry.npmjs.org/ws cache-miss
+22 silly packumentCache corgi:https://registry.npmjs.org/word-wrap cache-miss
+23 silly packumentCache corgi:https://registry.npmjs.org/xtend cache-miss
+24 silly packumentCache corgi:https://registry.npmjs.org/wide-align cache-miss
+25 silly packumentCache corgi:https://registry.npmjs.org/which cache-miss
+26 silly packumentCache corgi:https://registry.npmjs.org/why-is-node-running cache-miss
+27 silly packumentCache corgi:https://registry.npmjs.org/whatwg-url cache-miss
+28 silly packumentCache corgi:https://registry.npmjs.org/webidl-conversions cache-miss
+29 silly packumentCache corgi:https://registry.npmjs.org/vite-node cache-miss
+30 silly packumentCache corgi:https://registry.npmjs.org/vitest cache-miss
+31 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+32 silly packumentCache corgi:https://registry.npmjs.org/vary cache-miss
+33 silly packumentCache corgi:https://registry.npmjs.org/util-deprecate cache-miss
+34 silly packumentCache corgi:https://registry.npmjs.org/uuid cache-miss
+35 silly packumentCache corgi:https://registry.npmjs.org/uri-js cache-miss
+36 silly packumentCache corgi:https://registry.npmjs.org/undici-types cache-miss
+37 silly packumentCache corgi:https://registry.npmjs.org/type-check cache-miss
+38 silly packumentCache corgi:https://registry.npmjs.org/tr46 cache-miss
+39 silly packumentCache corgi:https://registry.npmjs.org/typescript cache-miss
+40 silly packumentCache corgi:https://registry.npmjs.org/tsx cache-miss
+41 silly packumentCache corgi:https://registry.npmjs.org/toidentifier cache-miss
+42 silly packumentCache corgi:https://registry.npmjs.org/toad-cache cache-miss
+43 silly packumentCache corgi:https://registry.npmjs.org/tinyspy cache-miss
+44 silly packumentCache corgi:https://registry.npmjs.org/tinyrainbow cache-miss
+45 silly packumentCache corgi:https://registry.npmjs.org/tinyglobby cache-miss
+46 silly packumentCache corgi:https://registry.npmjs.org/tinypool cache-miss
+47 silly packumentCache corgi:https://registry.npmjs.org/tinyexec cache-miss
+48 silly packumentCache corgi:https://registry.npmjs.org/tinybench cache-miss
+49 silly packumentCache corgi:https://registry.npmjs.org/thread-stream cache-miss
+50 silly packumentCache corgi:https://registry.npmjs.org/supports-color cache-miss
+51 silly packumentCache corgi:https://registry.npmjs.org/tar cache-miss
+52 silly packumentCache corgi:https://registry.npmjs.org/strip-literal cache-miss
+53 silly packumentCache corgi:https://registry.npmjs.org/strip-ansi cache-miss
+54 silly packumentCache corgi:https://registry.npmjs.org/string-width cache-miss
+55 silly packumentCache corgi:https://registry.npmjs.org/strip-json-comments cache-miss
+56 silly packumentCache corgi:https://registry.npmjs.org/string_decoder cache-miss
+57 silly packumentCache corgi:https://registry.npmjs.org/std-env cache-miss
+58 silly packumentCache corgi:https://registry.npmjs.org/standard-as-callback cache-miss
+59 silly packumentCache corgi:https://registry.npmjs.org/stackback cache-miss
+60 silly packumentCache corgi:https://registry.npmjs.org/statuses cache-miss
+61 silly packumentCache corgi:https://registry.npmjs.org/split2 cache-miss
+62 silly packumentCache corgi:https://registry.npmjs.org/source-map-js cache-miss
+63 silly packumentCache corgi:https://registry.npmjs.org/socket.io-parser cache-miss
+64 silly packumentCache corgi:https://registry.npmjs.org/sonic-boom cache-miss
+65 silly packumentCache corgi:https://registry.npmjs.org/socket.io-adapter cache-miss
+66 silly packumentCache corgi:https://registry.npmjs.org/socket.io cache-miss
+67 silly packumentCache corgi:https://registry.npmjs.org/signal-exit cache-miss
+68 silly packumentCache corgi:https://registry.npmjs.org/siginfo cache-miss
+69 silly packumentCache corgi:https://registry.npmjs.org/shebang-command cache-miss
+70 silly packumentCache corgi:https://registry.npmjs.org/shebang-regex cache-miss
+71 silly packumentCache corgi:https://registry.npmjs.org/setprototypeof cache-miss
+72 silly packumentCache corgi:https://registry.npmjs.org/set-cookie-parser cache-miss
+73 silly packumentCache corgi:https://registry.npmjs.org/set-blocking cache-miss
+74 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+75 silly packumentCache corgi:https://registry.npmjs.org/secure-json-parse cache-miss
+76 silly packumentCache corgi:https://registry.npmjs.org/safe-stable-stringify cache-miss
+77 silly packumentCache corgi:https://registry.npmjs.org/safe-regex2 cache-miss
+78 silly packumentCache corgi:https://registry.npmjs.org/safe-buffer cache-miss
+79 silly packumentCache corgi:https://registry.npmjs.org/rollup cache-miss
+80 silly packumentCache corgi:https://registry.npmjs.org/rimraf cache-miss
+81 silly packumentCache corgi:https://registry.npmjs.org/rfdc cache-miss
+82 silly packumentCache corgi:https://registry.npmjs.org/reusify cache-miss
+83 silly packumentCache corgi:https://registry.npmjs.org/resolve-from cache-miss
+84 silly packumentCache corgi:https://registry.npmjs.org/resolve-pkg-maps cache-miss
+85 silly packumentCache corgi:https://registry.npmjs.org/ret cache-miss
+86 silly packumentCache corgi:https://registry.npmjs.org/require-from-string cache-miss
+87 silly packumentCache corgi:https://registry.npmjs.org/redis-parser cache-miss
+88 silly packumentCache corgi:https://registry.npmjs.org/redis-errors cache-miss
+89 silly packumentCache corgi:https://registry.npmjs.org/real-require cache-miss
+90 silly packumentCache corgi:https://registry.npmjs.org/readdirp cache-miss
+91 silly packumentCache corgi:https://registry.npmjs.org/readable-stream cache-miss
+92 silly packumentCache corgi:https://registry.npmjs.org/rc9 cache-miss
+93 silly packumentCache corgi:https://registry.npmjs.org/pure-rand cache-miss
+94 silly packumentCache corgi:https://registry.npmjs.org/quick-format-unescaped cache-miss
+95 silly packumentCache corgi:https://registry.npmjs.org/punycode cache-miss
+96 silly packumentCache corgi:https://registry.npmjs.org/pump cache-miss
+97 silly packumentCache corgi:https://registry.npmjs.org/process-warning cache-miss
+98 silly packumentCache corgi:https://registry.npmjs.org/prisma cache-miss
+99 silly packumentCache corgi:https://registry.npmjs.org/prelude-ls cache-miss
+100 silly packumentCache corgi:https://registry.npmjs.org/postgres-date cache-miss
+101 silly packumentCache corgi:https://registry.npmjs.org/postgres-interval cache-miss
+102 silly packumentCache corgi:https://registry.npmjs.org/postgres-bytea cache-miss
+103 silly packumentCache corgi:https://registry.npmjs.org/postgres-array cache-miss
+104 silly packumentCache corgi:https://registry.npmjs.org/pkg-types cache-miss
+105 silly packumentCache corgi:https://registry.npmjs.org/pino-std-serializers cache-miss
+106 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+107 silly packumentCache corgi:https://registry.npmjs.org/pino-pretty cache-miss
+108 silly packumentCache corgi:https://registry.npmjs.org/pino-abstract-transport cache-miss
+109 silly packumentCache corgi:https://registry.npmjs.org/pino cache-miss
+110 silly packumentCache corgi:https://registry.npmjs.org/picomatch cache-miss
+111 silly packumentCache corgi:https://registry.npmjs.org/picocolors cache-miss
+112 silly packumentCache corgi:https://registry.npmjs.org/pgpass cache-miss
+113 silly packumentCache corgi:https://registry.npmjs.org/pg-protocol cache-miss
+114 silly packumentCache corgi:https://registry.npmjs.org/pg-types cache-miss
+115 silly packumentCache corgi:https://registry.npmjs.org/pg-pool cache-miss
+116 silly packumentCache corgi:https://registry.npmjs.org/pg-int8 cache-miss
+117 silly packumentCache corgi:https://registry.npmjs.org/pg-connection-string cache-miss
+118 silly packumentCache corgi:https://registry.npmjs.org/pg-cloudflare cache-miss
+119 silly packumentCache corgi:https://registry.npmjs.org/pg cache-miss
+120 silly packumentCache corgi:https://registry.npmjs.org/perfect-debounce cache-miss
+121 silly packumentCache corgi:https://registry.npmjs.org/pathe cache-miss
+122 silly packumentCache corgi:https://registry.npmjs.org/pathval cache-miss
+123 silly packumentCache corgi:https://registry.npmjs.org/path-scurry cache-miss
+124 silly packumentCache corgi:https://registry.npmjs.org/path-is-absolute cache-miss
+125 silly packumentCache corgi:https://registry.npmjs.org/path-key cache-miss
+126 silly packumentCache corgi:https://registry.npmjs.org/path-exists cache-miss
+127 silly packumentCache corgi:https://registry.npmjs.org/p-locate cache-miss
+128 silly packumentCache corgi:https://registry.npmjs.org/parent-module cache-miss
+129 silly packumentCache corgi:https://registry.npmjs.org/p-limit cache-miss
+130 silly packumentCache corgi:https://registry.npmjs.org/optionator cache-miss
+131 silly packumentCache corgi:https://registry.npmjs.org/openapi-types cache-miss
+132 silly packumentCache corgi:https://registry.npmjs.org/ohash cache-miss
+133 silly packumentCache corgi:https://registry.npmjs.org/once cache-miss
+134 silly packumentCache corgi:https://registry.npmjs.org/on-exit-leak-free cache-miss
+135 silly packumentCache corgi:https://registry.npmjs.org/obliterator cache-miss
+136 silly packumentCache corgi:https://registry.npmjs.org/object-assign cache-miss
+137 silly packumentCache corgi:https://registry.npmjs.org/nypm cache-miss
+138 silly packumentCache corgi:https://registry.npmjs.org/npmlog cache-miss
+139 silly packumentCache corgi:https://registry.npmjs.org/nopt cache-miss
+140 silly packumentCache corgi:https://registry.npmjs.org/node-fetch-native cache-miss
+141 silly packumentCache corgi:https://registry.npmjs.org/node-fetch cache-miss
+142 silly packumentCache corgi:https://registry.npmjs.org/node-gyp-build-optional-packages cache-miss
+143 silly packumentCache corgi:https://registry.npmjs.org/node-addon-api cache-miss
+144 silly packumentCache corgi:https://registry.npmjs.org/negotiator cache-miss
+145 silly packumentCache corgi:https://registry.npmjs.org/nanoid cache-miss
+146 silly packumentCache corgi:https://registry.npmjs.org/natural-compare cache-miss
+147 silly packumentCache corgi:https://registry.npmjs.org/msgpackr-extract cache-miss
+148 silly packumentCache corgi:https://registry.npmjs.org/msgpackr cache-miss
+149 silly packumentCache corgi:https://registry.npmjs.org/mnemonist cache-miss
+150 silly packumentCache corgi:https://registry.npmjs.org/ms cache-miss
+151 silly packumentCache corgi:https://registry.npmjs.org/mkdirp cache-miss
+152 silly packumentCache corgi:https://registry.npmjs.org/minipass cache-miss
+153 silly packumentCache corgi:https://registry.npmjs.org/minimist cache-miss
+154 silly packumentCache corgi:https://registry.npmjs.org/minizlib cache-miss
+155 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+156 silly packumentCache corgi:https://registry.npmjs.org/mime-types cache-miss
+157 silly packumentCache corgi:https://registry.npmjs.org/mime cache-miss
+158 silly packumentCache corgi:https://registry.npmjs.org/mime-db cache-miss
+159 silly packumentCache corgi:https://registry.npmjs.org/meilisearch cache-miss
+160 silly packumentCache corgi:https://registry.npmjs.org/make-dir cache-miss
+161 silly packumentCache corgi:https://registry.npmjs.org/magic-string cache-miss
+162 silly packumentCache corgi:https://registry.npmjs.org/luxon cache-miss
+163 silly packumentCache corgi:https://registry.npmjs.org/lru-cache cache-miss
+164 silly packumentCache corgi:https://registry.npmjs.org/loupe cache-miss
+165 silly packumentCache corgi:https://registry.npmjs.org/lodash.once cache-miss
+166 silly packumentCache corgi:https://registry.npmjs.org/lodash.merge cache-miss
+167 silly packumentCache corgi:https://registry.npmjs.org/lodash.isstring cache-miss
+168 silly packumentCache corgi:https://registry.npmjs.org/lodash.isplainobject cache-miss
+169 silly packumentCache corgi:https://registry.npmjs.org/lodash.isnumber cache-miss
+170 silly packumentCache corgi:https://registry.npmjs.org/lodash.isinteger cache-miss
+171 silly packumentCache corgi:https://registry.npmjs.org/lodash.isboolean cache-miss
+172 silly packumentCache corgi:https://registry.npmjs.org/lodash.isarguments cache-miss
+173 silly packumentCache corgi:https://registry.npmjs.org/lodash.defaults cache-miss
+174 silly packumentCache corgi:https://registry.npmjs.org/locate-path cache-miss
+175 silly packumentCache corgi:https://registry.npmjs.org/lodash cache-miss
+176 silly packumentCache corgi:https://registry.npmjs.org/lodash.includes cache-miss
+177 silly packumentCache corgi:https://registry.npmjs.org/levn cache-miss
+178 silly packumentCache corgi:https://registry.npmjs.org/light-my-request cache-miss
+179 silly packumentCache corgi:https://registry.npmjs.org/keyv cache-miss
+180 silly packumentCache corgi:https://registry.npmjs.org/jws cache-miss
+181 silly packumentCache corgi:https://registry.npmjs.org/jwa cache-miss
+182 silly packumentCache corgi:https://registry.npmjs.org/jsonwebtoken cache-miss
+183 silly packumentCache corgi:https://registry.npmjs.org/json-stable-stringify-without-jsonify cache-miss
+184 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse cache-miss
+185 silly packumentCache corgi:https://registry.npmjs.org/json-schema-resolver cache-miss
+186 silly packumentCache corgi:https://registry.npmjs.org/json-schema-ref-resolver cache-miss
+187 silly packumentCache corgi:https://registry.npmjs.org/json-buffer cache-miss
+188 silly packumentCache corgi:https://registry.npmjs.org/js-yaml cache-miss
+189 silly packumentCache corgi:https://registry.npmjs.org/js-tokens cache-miss
+190 silly packumentCache corgi:https://registry.npmjs.org/joycon cache-miss
+191 silly packumentCache corgi:https://registry.npmjs.org/jiti cache-miss
+192 silly packumentCache corgi:https://registry.npmjs.org/isexe cache-miss
+193 silly packumentCache corgi:https://registry.npmjs.org/is-fullwidth-code-point cache-miss
+194 silly packumentCache corgi:https://registry.npmjs.org/is-glob cache-miss
+195 silly packumentCache corgi:https://registry.npmjs.org/is-extglob cache-miss
+196 silly packumentCache corgi:https://registry.npmjs.org/ipaddr.js cache-miss
+197 silly packumentCache corgi:https://registry.npmjs.org/ioredis cache-miss
+198 silly packumentCache corgi:https://registry.npmjs.org/inherits cache-miss
+199 silly packumentCache corgi:https://registry.npmjs.org/inflight cache-miss
+200 silly packumentCache corgi:https://registry.npmjs.org/imurmurhash cache-miss
+201 silly packumentCache corgi:https://registry.npmjs.org/import-fresh cache-miss
+202 silly packumentCache corgi:https://registry.npmjs.org/ignore cache-miss
+203 silly packumentCache corgi:https://registry.npmjs.org/https-proxy-agent cache-miss
+204 silly packumentCache corgi:https://registry.npmjs.org/http-errors cache-miss
+205 silly packumentCache corgi:https://registry.npmjs.org/help-me cache-miss
+206 silly packumentCache corgi:https://registry.npmjs.org/helmet cache-miss
+207 silly packumentCache corgi:https://registry.npmjs.org/has-unicode cache-miss
+208 silly packumentCache corgi:https://registry.npmjs.org/has-flag cache-miss
+209 silly packumentCache corgi:https://registry.npmjs.org/globals cache-miss
+210 silly packumentCache corgi:https://registry.npmjs.org/glob-parent cache-miss
+211 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+212 silly packumentCache corgi:https://registry.npmjs.org/get-tsconfig cache-miss
+213 silly packumentCache corgi:https://registry.npmjs.org/giget cache-miss
+214 silly packumentCache corgi:https://registry.npmjs.org/get-port cache-miss
+215 silly packumentCache corgi:https://registry.npmjs.org/gauge cache-miss
+216 silly packumentCache corgi:https://registry.npmjs.org/fs.realpath cache-miss
+217 silly packumentCache corgi:https://registry.npmjs.org/fs-minipass cache-miss
+218 silly packumentCache corgi:https://registry.npmjs.org/flatted cache-miss
+219 silly packumentCache corgi:https://registry.npmjs.org/flat-cache cache-miss
+220 silly packumentCache corgi:https://registry.npmjs.org/find-my-way cache-miss
+221 silly packumentCache corgi:https://registry.npmjs.org/find-up cache-miss
+222 silly packumentCache corgi:https://registry.npmjs.org/file-entry-cache cache-miss
+223 silly packumentCache corgi:https://registry.npmjs.org/fastq cache-miss
+224 silly packumentCache corgi:https://registry.npmjs.org/fdir cache-miss
+225 silly packumentCache corgi:https://registry.npmjs.org/fastify-plugin cache-miss
+226 silly packumentCache corgi:https://registry.npmjs.org/fastify cache-miss
+227 silly packumentCache corgi:https://registry.npmjs.org/fast-uri cache-miss
+228 silly packumentCache corgi:https://registry.npmjs.org/fast-safe-stringify cache-miss
+229 silly packumentCache corgi:https://registry.npmjs.org/fast-querystring cache-miss
+230 silly packumentCache corgi:https://registry.npmjs.org/fast-levenshtein cache-miss
+231 silly packumentCache corgi:https://registry.npmjs.org/fast-json-stringify cache-miss
+232 silly packumentCache corgi:https://registry.npmjs.org/fast-json-stable-stringify cache-miss
+233 silly packumentCache corgi:https://registry.npmjs.org/fast-decode-uri-component cache-miss
+234 silly packumentCache corgi:https://registry.npmjs.org/fast-deep-equal cache-miss
+235 silly packumentCache corgi:https://registry.npmjs.org/fast-copy cache-miss
+236 silly packumentCache corgi:https://registry.npmjs.org/expect-type cache-miss
+237 silly packumentCache corgi:https://registry.npmjs.org/exsolve cache-miss
+238 silly packumentCache corgi:https://registry.npmjs.org/fast-check cache-miss
+239 silly packumentCache corgi:https://registry.npmjs.org/esutils cache-miss
+240 silly packumentCache corgi:https://registry.npmjs.org/estree-walker cache-miss
+241 silly packumentCache corgi:https://registry.npmjs.org/esrecurse cache-miss
+242 silly packumentCache corgi:https://registry.npmjs.org/estraverse cache-miss
+243 silly packumentCache corgi:https://registry.npmjs.org/espree cache-miss
+244 silly packumentCache corgi:https://registry.npmjs.org/esquery cache-miss
+245 silly packumentCache corgi:https://registry.npmjs.org/eslint-scope cache-miss
+246 silly packumentCache corgi:https://registry.npmjs.org/eslint-visitor-keys cache-miss
+247 silly packumentCache corgi:https://registry.npmjs.org/eslint cache-miss
+248 silly packumentCache corgi:https://registry.npmjs.org/escape-string-regexp cache-miss
+249 silly packumentCache corgi:https://registry.npmjs.org/escape-html cache-miss
+250 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+251 silly packumentCache corgi:https://registry.npmjs.org/es-module-lexer cache-miss
+252 silly packumentCache corgi:https://registry.npmjs.org/engine.io-parser cache-miss
+253 silly packumentCache corgi:https://registry.npmjs.org/end-of-stream cache-miss
+254 silly packumentCache corgi:https://registry.npmjs.org/engine.io cache-miss
+255 silly packumentCache corgi:https://registry.npmjs.org/empathic cache-miss
+256 silly packumentCache corgi:https://registry.npmjs.org/emoji-regex cache-miss
+257 silly packumentCache corgi:https://registry.npmjs.org/ecdsa-sig-formatter cache-miss
+258 silly packumentCache corgi:https://registry.npmjs.org/effect cache-miss
+259 silly packumentCache corgi:https://registry.npmjs.org/dotenv cache-miss
+260 silly packumentCache corgi:https://registry.npmjs.org/depd cache-miss
+261 silly packumentCache corgi:https://registry.npmjs.org/dequal cache-miss
+262 silly packumentCache corgi:https://registry.npmjs.org/detect-libc cache-miss
+263 silly packumentCache corgi:https://registry.npmjs.org/destr cache-miss
+264 silly packumentCache corgi:https://registry.npmjs.org/denque cache-miss
+265 silly packumentCache corgi:https://registry.npmjs.org/delegates cache-miss
+266 silly packumentCache corgi:https://registry.npmjs.org/defu cache-miss
+267 silly packumentCache corgi:https://registry.npmjs.org/deepmerge-ts cache-miss
+268 silly packumentCache corgi:https://registry.npmjs.org/deep-eql cache-miss
+269 silly packumentCache corgi:https://registry.npmjs.org/deep-is cache-miss
+270 silly packumentCache corgi:https://registry.npmjs.org/debug cache-miss
+271 silly packumentCache corgi:https://registry.npmjs.org/dateformat cache-miss
+272 silly packumentCache corgi:https://registry.npmjs.org/cross-spawn cache-miss
+273 silly packumentCache corgi:https://registry.npmjs.org/cron-parser cache-miss
+274 silly packumentCache corgi:https://registry.npmjs.org/cors cache-miss
+275 silly packumentCache corgi:https://registry.npmjs.org/cookie cache-miss
+276 silly packumentCache corgi:https://registry.npmjs.org/content-disposition cache-miss
+277 silly packumentCache corgi:https://registry.npmjs.org/console-control-strings cache-miss
+278 silly packumentCache corgi:https://registry.npmjs.org/consola cache-miss
+279 silly packumentCache corgi:https://registry.npmjs.org/confbox cache-miss
+280 silly packumentCache corgi:https://registry.npmjs.org/concat-map cache-miss
+281 silly packumentCache corgi:https://registry.npmjs.org/colorette cache-miss
+282 silly packumentCache corgi:https://registry.npmjs.org/color-support cache-miss
+283 silly packumentCache corgi:https://registry.npmjs.org/color-name cache-miss
+284 silly packumentCache corgi:https://registry.npmjs.org/color-convert cache-miss
+285 silly packumentCache corgi:https://registry.npmjs.org/cluster-key-slot cache-miss
+286 silly packumentCache corgi:https://registry.npmjs.org/chokidar cache-miss
+287 silly packumentCache corgi:https://registry.npmjs.org/citty cache-miss
+288 silly packumentCache corgi:https://registry.npmjs.org/chownr cache-miss
+289 silly packumentCache corgi:https://registry.npmjs.org/check-error cache-miss
+290 silly packumentCache corgi:https://registry.npmjs.org/chalk cache-miss
+291 silly packumentCache corgi:https://registry.npmjs.org/chai cache-miss
+292 silly packumentCache corgi:https://registry.npmjs.org/callsites cache-miss
+293 silly packumentCache corgi:https://registry.npmjs.org/cac cache-miss
+294 silly packumentCache corgi:https://registry.npmjs.org/bull cache-miss
+295 silly packumentCache corgi:https://registry.npmjs.org/c12 cache-miss
+296 silly packumentCache corgi:https://registry.npmjs.org/buffer-equal-constant-time cache-miss
+297 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion cache-miss
+298 silly packumentCache corgi:https://registry.npmjs.org/base64id cache-miss
+299 silly packumentCache corgi:https://registry.npmjs.org/bcrypt cache-miss
+300 silly packumentCache corgi:https://registry.npmjs.org/balanced-match cache-miss
+301 silly packumentCache corgi:https://registry.npmjs.org/avvio cache-miss
+302 silly packumentCache corgi:https://registry.npmjs.org/argparse cache-miss
+303 silly packumentCache corgi:https://registry.npmjs.org/atomic-sleep cache-miss
+304 silly packumentCache corgi:https://registry.npmjs.org/assertion-error cache-miss
+305 silly packumentCache corgi:https://registry.npmjs.org/aproba cache-miss
+306 silly packumentCache corgi:https://registry.npmjs.org/are-we-there-yet cache-miss
+307 silly packumentCache corgi:https://registry.npmjs.org/ansi-regex cache-miss
+308 silly packumentCache corgi:https://registry.npmjs.org/ansi-styles cache-miss
+309 silly packumentCache corgi:https://registry.npmjs.org/ajv-formats cache-miss
+310 silly packumentCache corgi:https://registry.npmjs.org/ajv cache-miss
+311 silly packumentCache corgi:https://registry.npmjs.org/agent-base cache-miss
+312 silly packumentCache corgi:https://registry.npmjs.org/acorn-jsx cache-miss
+313 silly packumentCache corgi:https://registry.npmjs.org/acorn cache-miss
+314 silly packumentCache corgi:https://registry.npmjs.org/accepts cache-miss
+315 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2futils cache-miss
+316 silly packumentCache corgi:https://registry.npmjs.org/abstract-logging cache-miss
+317 silly packumentCache corgi:https://registry.npmjs.org/abbrev cache-miss
+318 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fspy cache-miss
+319 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fsnapshot cache-miss
+320 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fpretty-format cache-miss
+321 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2frunner cache-miss
+322 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fmocker cache-miss
+323 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fexpect cache-miss
+324 silly packumentCache corgi:https://registry.npmjs.org/@types%2fws cache-miss
+325 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-22.19.17.tgz 1ms (cache hit)
+326 silly packumentCache corgi:https://registry.npmjs.org/@types%2fms cache-miss
+327 http cache @types/jsonwebtoken@https://registry.npmjs.org/@types/jsonwebtoken/-/jsonwebtoken-9.0.10.tgz 0ms (cache hit)
+328 silly packumentCache corgi:https://registry.npmjs.org/@types%2festree cache-miss
+329 silly packumentCache corgi:https://registry.npmjs.org/@types%2fjson-schema cache-miss
+330 silly packumentCache corgi:https://registry.npmjs.org/@types%2fdeep-eql cache-miss
+331 silly packumentCache corgi:https://registry.npmjs.org/@types%2fcors cache-miss
+332 silly packumentCache corgi:https://registry.npmjs.org/@standard-schema%2fspec cache-miss
+333 silly packumentCache corgi:https://registry.npmjs.org/@types%2fchai cache-miss
+334 silly packumentCache corgi:https://registry.npmjs.org/@types%2fbcrypt cache-miss
+335 silly packumentCache corgi:https://registry.npmjs.org/@socket.io%2fcomponent-emitter cache-miss
+336 silly packumentCache corgi:https://registry.npmjs.org/@rollup%2frollup-win32-x64-msvc cache-miss
+337 silly packumentCache corgi:https://registry.npmjs.org/@rollup%2frollup-win32-x64-gnu cache-miss
+338 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fget-platform cache-miss
+339 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2ffetch-engine cache-miss
+340 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fengines cache-miss
+341 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fengines-version cache-miss
+342 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fconfig cache-miss
+343 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fdebug cache-miss
+344 silly packumentCache corgi:https://registry.npmjs.org/@msgpackr-extract%2fmsgpackr-extract-win32-x64 cache-miss
+345 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fclient cache-miss
+346 silly packumentCache corgi:https://registry.npmjs.org/@pinojs%2fredact cache-miss
+347 silly packumentCache corgi:https://registry.npmjs.org/@mapbox%2fnode-pre-gyp cache-miss
+348 silly packumentCache corgi:https://registry.npmjs.org/@lukeed%2fms cache-miss
+349 silly packumentCache corgi:https://registry.npmjs.org/@ioredis%2fcommands cache-miss
+350 silly packumentCache corgi:https://registry.npmjs.org/@jridgewell%2fsourcemap-codec cache-miss
+351 silly packumentCache corgi:https://registry.npmjs.org/@humanwhocodes%2fretry cache-miss
+352 silly packumentCache corgi:https://registry.npmjs.org/@humanwhocodes%2fmodule-importer cache-miss
+353 http cache @fastify/swagger-ui@https://registry.npmjs.org/@fastify/swagger-ui/-/swagger-ui-5.2.6.tgz 1ms (cache hit)
+354 silly packumentCache corgi:https://registry.npmjs.org/@humanfs%2ftypes cache-miss
+355 http cache @fastify/swagger@https://registry.npmjs.org/@fastify/swagger/-/swagger-9.7.0.tgz 1ms (cache hit)
+356 silly packumentCache corgi:https://registry.npmjs.org/@humanfs%2fnode cache-miss
+357 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fsend cache-miss
+358 silly packumentCache corgi:https://registry.npmjs.org/@humanfs%2fcore cache-miss
+359 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fstatic cache-miss
+360 http cache @fastify/rate-limit@https://registry.npmjs.org/@fastify/rate-limit/-/rate-limit-10.3.0.tgz 0ms (cache hit)
+361 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fproxy-addr cache-miss
+362 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fhelmet cache-miss
+363 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fmerge-json-schemas cache-miss
+364 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2ffast-json-stringify-compiler cache-miss
+365 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fforwarded cache-miss
+366 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fajv-compiler cache-miss
+367 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fcors cache-miss
+368 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2ferror cache-miss
+369 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fplugin-kit cache-miss
+370 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2faccept-negotiator cache-miss
+371 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fobject-schema cache-miss
+372 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fjs cache-miss
+373 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2feslintrc cache-miss
+374 silly packumentCache corgi:https://registry.npmjs.org/@eslint-community%2fregexpp cache-miss
+375 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fconfig-array cache-miss
+376 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fconfig-helpers cache-miss
+377 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fcore cache-miss
+378 silly packumentCache corgi:https://registry.npmjs.org/@esbuild%2fwin32-x64 cache-miss
+379 silly packumentCache corgi:https://registry.npmjs.org/@eslint-community%2feslint-utils cache-miss
+380 silly packumentCache corgi:https://registry.npmjs.org/minipass cache-miss
+381 silly packumentCache corgi:https://registry.npmjs.org/tinyexec cache-miss
+382 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+383 silly packumentCache corgi:https://registry.npmjs.org/strip-json-comments cache-miss
+384 silly packumentCache corgi:https://registry.npmjs.org/minipass cache-miss
+385 silly packumentCache corgi:https://registry.npmjs.org/pino-abstract-transport cache-miss
+386 silly packumentCache corgi:https://registry.npmjs.org/citty cache-miss
+387 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+388 silly packumentCache corgi:https://registry.npmjs.org/process-warning cache-miss
+389 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+390 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion cache-miss
+391 silly packumentCache corgi:https://registry.npmjs.org/minipass cache-miss
+392 silly packumentCache corgi:https://registry.npmjs.org/balanced-match cache-miss
+393 silly packumentCache corgi:https://registry.npmjs.org/ajv cache-miss
+394 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse cache-miss
+395 silly packumentCache corgi:https://registry.npmjs.org/cookie cache-miss
+396 silly packumentCache corgi:https://registry.npmjs.org/ajv cache-miss
+397 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse cache-miss
+398 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse cache-miss
+399 silly packumentCache corgi:https://registry.npmjs.org/eslint-visitor-keys cache-miss
+400 silly packumentCache corgi:https://registry.npmjs.org/ajv cache-miss
+401 http cache https://registry.npmjs.org/tinyexec 715ms (cache hit)
+402 silly packumentCache corgi:https://registry.npmjs.org/tinyexec set size:17882 disposed:false
+403 http cache https://registry.npmjs.org/strip-json-comments 727ms (cache hit)
+404 silly packumentCache corgi:https://registry.npmjs.org/strip-json-comments set size:18380 disposed:false
+405 http cache https://registry.npmjs.org/semver 724ms (cache hit)
+406 silly packumentCache corgi:https://registry.npmjs.org/semver set size:96449 disposed:false
+407 http cache https://registry.npmjs.org/process-warning 718ms (cache hit)
+408 silly packumentCache corgi:https://registry.npmjs.org/process-warning set size:11318 disposed:false
+409 http cache https://registry.npmjs.org/pino-abstract-transport 718ms (cache hit)
+410 silly packumentCache corgi:https://registry.npmjs.org/pino-abstract-transport set size:11976 disposed:false
+411 http cache https://registry.npmjs.org/minipass 709ms (cache hit)
+412 silly packumentCache corgi:https://registry.npmjs.org/minipass set size:116492 disposed:false
+413 http cache https://registry.npmjs.org/json-schema-traverse 705ms (cache hit)
+414 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse set size:9352 disposed:false
+415 http cache https://registry.npmjs.org/eslint-visitor-keys 691ms (cache hit)
+416 silly packumentCache corgi:https://registry.npmjs.org/eslint-visitor-keys set size:28507 disposed:false
+417 http cache https://registry.npmjs.org/citty 680ms (cache hit)
+418 silly packumentCache corgi:https://registry.npmjs.org/citty set size:14898 disposed:false
+419 http cache https://registry.npmjs.org/cookie 687ms (cache hit)
+420 silly packumentCache corgi:https://registry.npmjs.org/cookie set size:23677 disposed:false
+421 http cache https://registry.npmjs.org/brace-expansion 680ms (cache hit)
+422 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion set size:22573 disposed:false
+423 http cache https://registry.npmjs.org/balanced-match 682ms (cache hit)
+424 silly packumentCache corgi:https://registry.npmjs.org/balanced-match set size:13513 disposed:false
+425 http cache https://registry.npmjs.org/minimatch 721ms (cache hit)
+426 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:168441 disposed:false
+427 http cache https://registry.npmjs.org/glob 709ms (cache hit)
+428 silly packumentCache corgi:https://registry.npmjs.org/glob set size:199194 disposed:false
+429 http cache https://registry.npmjs.org/@vitest%2fexpect 684ms (cache hit)
+430 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fexpect set size:182413 disposed:false
+431 http cache https://registry.npmjs.org/@types%2festree 688ms (cache hit)
+432 silly packumentCache corgi:https://registry.npmjs.org/@types%2festree set size:37134 disposed:false
+433 http cache https://registry.npmjs.org/@vitest%2fmocker 693ms (cache hit)
+434 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fmocker set size:106319 disposed:false
+435 http cache https://registry.npmjs.org/@socket.io%2fcomponent-emitter 689ms (cache hit)
+436 silly packumentCache corgi:https://registry.npmjs.org/@socket.io%2fcomponent-emitter set size:6561 disposed:false
+437 http cache https://registry.npmjs.org/@vitest%2frunner 697ms (cache hit)
+438 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2frunner set size:154079 disposed:false
+439 http cache https://registry.npmjs.org/@types%2fcors 693ms (cache hit)
+440 silly packumentCache corgi:https://registry.npmjs.org/@types%2fcors set size:27950 disposed:false
+441 http cache https://registry.npmjs.org/@types%2fchai 694ms (cache hit)
+442 silly packumentCache corgi:https://registry.npmjs.org/@types%2fchai set size:82295 disposed:false
+443 http cache https://registry.npmjs.org/@rollup%2frollup-win32-x64-gnu 694ms (cache hit)
+444 silly packumentCache corgi:https://registry.npmjs.org/@rollup%2frollup-win32-x64-gnu set size:22874 disposed:false
+445 http cache https://registry.npmjs.org/@types%2fbcrypt 697ms (cache hit)
+446 silly packumentCache corgi:https://registry.npmjs.org/@types%2fbcrypt set size:14574 disposed:false
+447 http cache https://registry.npmjs.org/@rollup%2frollup-win32-x64-msvc 698ms (cache hit)
+448 silly packumentCache corgi:https://registry.npmjs.org/@rollup%2frollup-win32-x64-msvc set size:126639 disposed:false
+449 http cache https://registry.npmjs.org/ajv 710ms (cache hit)
+450 silly packumentCache corgi:https://registry.npmjs.org/ajv set size:467559 disposed:false
+451 http cache https://registry.npmjs.org/@pinojs%2fredact 701ms (cache hit)
+452 silly packumentCache corgi:https://registry.npmjs.org/@pinojs%2fredact set size:1585 disposed:false
+453 http cache https://registry.npmjs.org/@prisma%2fconfig 706ms (cache hit)
+454 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fconfig set size:1428956 disposed:false
+455 http cache https://registry.npmjs.org/@prisma%2fengines-version 722ms (cache hit)
+456 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fengines-version set size:4760500 disposed:false
+457 http cache https://registry.npmjs.org/@prisma%2fengines 757ms (cache hit)
+458 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fengines set size:10801434 disposed:false
+459 http cache https://registry.npmjs.org/@msgpackr-extract%2fmsgpackr-extract-win32-x64 797ms (cache hit)
+460 silly packumentCache corgi:https://registry.npmjs.org/@msgpackr-extract%2fmsgpackr-extract-win32-x64 set size:15107 disposed:false
+461 http cache https://registry.npmjs.org/@humanwhocodes%2fretry 795ms (cache hit)
+462 silly packumentCache corgi:https://registry.npmjs.org/@humanwhocodes%2fretry set size:13562 disposed:false
+463 http cache https://registry.npmjs.org/@lukeed%2fms 797ms (cache hit)
+464 silly packumentCache corgi:https://registry.npmjs.org/@lukeed%2fms set size:5282 disposed:false
+465 http cache https://registry.npmjs.org/@prisma%2fget-platform 825ms (cache hit)
+466 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fget-platform set size:14898657 disposed:false
+467 http cache https://registry.npmjs.org/@ioredis%2fcommands 898ms (cache hit)
+468 silly packumentCache corgi:https://registry.npmjs.org/@ioredis%2fcommands set size:22802 disposed:false
+469 http cache https://registry.npmjs.org/@humanfs%2ftypes 897ms (cache hit)
+470 silly packumentCache corgi:https://registry.npmjs.org/@humanfs%2ftypes set size:6535 disposed:false
+471 http cache https://registry.npmjs.org/@humanwhocodes%2fmodule-importer 899ms (cache hit)
+472 silly packumentCache corgi:https://registry.npmjs.org/@humanwhocodes%2fmodule-importer set size:3746 disposed:false
+473 http cache https://registry.npmjs.org/@jridgewell%2fsourcemap-codec 900ms (cache hit)
+474 silly packumentCache corgi:https://registry.npmjs.org/@jridgewell%2fsourcemap-codec set size:18283 disposed:false
+475 http cache https://registry.npmjs.org/@humanfs%2fcore 899ms (cache hit)
+476 silly packumentCache corgi:https://registry.npmjs.org/@humanfs%2fcore set size:12342 disposed:false
+477 http cache https://registry.npmjs.org/@humanfs%2fnode 900ms (cache hit)
+478 silly packumentCache corgi:https://registry.npmjs.org/@humanfs%2fnode set size:14413 disposed:false
+479 http cache https://registry.npmjs.org/@fastify%2fhelmet 899ms (cache hit)
+480 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fhelmet set size:24202 disposed:false
+481 http cache https://registry.npmjs.org/@fastify%2fsend 902ms (cache hit)
+482 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fsend set size:15759 disposed:false
+483 http cache https://registry.npmjs.org/@fastify%2fproxy-addr 903ms (cache hit)
+484 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fproxy-addr set size:7646 disposed:false
+485 http cache https://registry.npmjs.org/@fastify%2fstatic 904ms (cache hit)
+486 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fstatic set size:68106 disposed:false
+487 http cache https://registry.npmjs.org/@fastify%2fforwarded 905ms (cache hit)
+488 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fforwarded set size:9548 disposed:false
+489 http cache https://registry.npmjs.org/@fastify%2fcors 905ms (cache hit)
+490 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fcors set size:25863 disposed:false
+491 http cache https://registry.npmjs.org/@fastify%2fmerge-json-schemas 907ms (cache hit)
+492 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fmerge-json-schemas set size:3006 disposed:false
+493 http cache https://registry.npmjs.org/@fastify%2ffast-json-stringify-compiler 908ms (cache hit)
+494 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2ffast-json-stringify-compiler set size:18076 disposed:false
+495 http cache https://registry.npmjs.org/@eslint%2fplugin-kit 908ms (cache hit)
+496 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fplugin-kit set size:20831 disposed:false
+497 http cache https://registry.npmjs.org/@fastify%2fajv-compiler 910ms (cache hit)
+498 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2fajv-compiler set size:31526 disposed:false
+499 http cache https://registry.npmjs.org/@fastify%2faccept-negotiator 909ms (cache hit)
+500 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2faccept-negotiator set size:5645 disposed:false
+501 http cache https://registry.npmjs.org/@fastify%2ferror 911ms (cache hit)
+502 silly packumentCache corgi:https://registry.npmjs.org/@fastify%2ferror set size:11006 disposed:false
+503 http cache https://registry.npmjs.org/@eslint%2fobject-schema 911ms (cache hit)
+504 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fobject-schema set size:9255 disposed:false
+505 http cache https://registry.npmjs.org/@eslint%2fjs 912ms (cache hit)
+506 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fjs set size:56618 disposed:false
+507 http cache https://registry.npmjs.org/@eslint-community%2fregexpp 912ms (cache hit)
+508 silly packumentCache corgi:https://registry.npmjs.org/@eslint-community%2fregexpp set size:39614 disposed:false
+509 http cache https://registry.npmjs.org/@eslint%2feslintrc 914ms (cache hit)
+510 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2feslintrc set size:83205 disposed:false
+511 http cache https://registry.npmjs.org/@eslint%2fconfig-array 917ms (cache hit)
+512 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fconfig-array set size:19036 disposed:false
+513 http cache https://registry.npmjs.org/@esbuild%2fwin32-x64 917ms (cache hit)
+514 silly packumentCache corgi:https://registry.npmjs.org/@esbuild%2fwin32-x64 set size:102952 disposed:false
+515 http cache https://registry.npmjs.org/@eslint%2fcore 919ms (cache hit)
+516 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fcore set size:20912 disposed:false
+517 http cache https://registry.npmjs.org/@eslint-community%2feslint-utils 919ms (cache hit)
+518 silly packumentCache corgi:https://registry.npmjs.org/@eslint-community%2feslint-utils set size:44347 disposed:false
+519 http cache https://registry.npmjs.org/glob 920ms (cache hit)
+520 silly packumentCache corgi:https://registry.npmjs.org/glob set size:199194 disposed:false
+521 silly packumentCache corgi:https://registry.npmjs.org/glob dispose
+522 http cache https://registry.npmjs.org/@eslint%2fconfig-helpers 923ms (cache hit)
+523 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fconfig-helpers set size:14689 disposed:false
+524 http cache https://registry.npmjs.org/strip-json-comments 922ms (cache hit)
+525 silly packumentCache corgi:https://registry.npmjs.org/strip-json-comments set size:18380 disposed:false
+526 silly packumentCache corgi:https://registry.npmjs.org/strip-json-comments dispose
+527 http cache https://registry.npmjs.org/citty 923ms (cache hit)
+528 silly packumentCache corgi:https://registry.npmjs.org/citty set size:14898 disposed:false
+529 silly packumentCache corgi:https://registry.npmjs.org/citty dispose
+530 http cache https://registry.npmjs.org/@prisma%2fdebug 968ms (cache hit)
+531 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fdebug set size:14210294 disposed:false
+532 http cache https://registry.npmjs.org/minipass 1052ms (cache hit)
+533 silly packumentCache corgi:https://registry.npmjs.org/minipass set size:116492 disposed:false
+534 silly packumentCache corgi:https://registry.npmjs.org/minipass dispose
+535 http cache https://registry.npmjs.org/process-warning 1056ms (cache hit)
+536 silly packumentCache corgi:https://registry.npmjs.org/process-warning set size:11318 disposed:false
+537 silly packumentCache corgi:https://registry.npmjs.org/process-warning dispose
+538 http cache https://registry.npmjs.org/semver 1059ms (cache hit)
+539 silly packumentCache corgi:https://registry.npmjs.org/semver set size:96449 disposed:false
+540 silly packumentCache corgi:https://registry.npmjs.org/semver dispose
+541 http cache https://registry.npmjs.org/brace-expansion 1062ms (cache hit)
+542 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion set size:22573 disposed:false
+543 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion dispose
+544 http cache https://registry.npmjs.org/minipass 1063ms (cache hit)
+545 silly packumentCache corgi:https://registry.npmjs.org/minipass set size:116492 disposed:true
+546 silly packumentCache corgi:https://registry.npmjs.org/minipass dispose
+547 http cache https://registry.npmjs.org/pino-abstract-transport 1066ms (cache hit)
+548 silly packumentCache corgi:https://registry.npmjs.org/pino-abstract-transport set size:11976 disposed:false
+549 silly packumentCache corgi:https://registry.npmjs.org/pino-abstract-transport dispose
+550 http cache https://registry.npmjs.org/json-schema-traverse 1065ms (cache hit)
+551 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse set size:9352 disposed:false
+552 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse dispose
+553 http cache https://registry.npmjs.org/balanced-match 1068ms (cache hit)
+554 silly packumentCache corgi:https://registry.npmjs.org/balanced-match set size:13513 disposed:false
+555 silly packumentCache corgi:https://registry.npmjs.org/balanced-match dispose
+556 http cache https://registry.npmjs.org/tinyexec 1071ms (cache hit)
+557 silly packumentCache corgi:https://registry.npmjs.org/tinyexec set size:17882 disposed:false
+558 silly packumentCache corgi:https://registry.npmjs.org/tinyexec dispose
+559 http cache https://registry.npmjs.org/ajv 1070ms (cache hit)
+560 silly packumentCache corgi:https://registry.npmjs.org/ajv set size:467559 disposed:false
+561 silly packumentCache corgi:https://registry.npmjs.org/ajv dispose
+562 http cache https://registry.npmjs.org/minimatch 1076ms (cache hit)
+563 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:168441 disposed:false
+564 silly packumentCache corgi:https://registry.npmjs.org/minimatch dispose
+565 http cache https://registry.npmjs.org/ajv 1078ms (cache hit)
+566 silly packumentCache corgi:https://registry.npmjs.org/ajv set size:467559 disposed:true
+567 silly packumentCache corgi:https://registry.npmjs.org/ajv dispose
+568 http cache https://registry.npmjs.org/json-schema-traverse 1081ms (cache hit)
+569 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse set size:9352 disposed:true
+570 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse dispose
+571 http cache https://registry.npmjs.org/cookie 1083ms (cache hit)
+572 silly packumentCache corgi:https://registry.npmjs.org/cookie set size:23677 disposed:false
+573 silly packumentCache corgi:https://registry.npmjs.org/cookie dispose
+574 http cache https://registry.npmjs.org/eslint-visitor-keys 1083ms (cache hit)
+575 silly packumentCache corgi:https://registry.npmjs.org/eslint-visitor-keys set size:28507 disposed:false
+576 silly packumentCache corgi:https://registry.npmjs.org/eslint-visitor-keys dispose
+577 http cache https://registry.npmjs.org/@prisma%2ffetch-engine 1133ms (cache hit)
+578 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2ffetch-engine set size:18601737 disposed:false
+579 http cache https://registry.npmjs.org/ajv 1208ms (cache hit)
+580 silly packumentCache corgi:https://registry.npmjs.org/ajv set size:467559 disposed:true
+581 silly packumentCache corgi:https://registry.npmjs.org/ajv dispose
+582 http cache https://registry.npmjs.org/@prisma%2fclient 1305ms (cache hit)
+583 silly packumentCache corgi:https://registry.npmjs.org/@prisma%2fclient set size:37798372 disposed:false
+584 http cache https://registry.npmjs.org/minipass 1529ms (cache hit)
+585 silly packumentCache corgi:https://registry.npmjs.org/minipass set size:116492 disposed:true
+586 silly packumentCache corgi:https://registry.npmjs.org/minipass dispose
+587 http cache https://registry.npmjs.org/json-schema-traverse 1528ms (cache hit)
+588 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse set size:9352 disposed:true
+589 silly packumentCache corgi:https://registry.npmjs.org/json-schema-traverse dispose
+590 http cache https://registry.npmjs.org/tinyexec/-/tinyexec-1.1.2.tgz 1162ms (cache hit)
+591 http cache https://registry.npmjs.org/process-warning/-/process-warning-5.0.0.tgz 1149ms (cache hit)
+592 http cache https://registry.npmjs.org/semver/-/semver-7.7.4.tgz 1152ms (cache hit)
+593 http cache https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-2.0.0.tgz 1149ms (cache hit)
+594 http cache https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-3.1.1.tgz 1157ms (cache hit)
+595 http cache https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-4.2.1.tgz 1145ms (cache hit)
+596 http cache https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz 1147ms (cache hit)
+597 http cache https://registry.npmjs.org/citty/-/citty-0.1.6.tgz 1146ms (cache hit)
+598 http cache https://registry.npmjs.org/minimatch/-/minimatch-3.1.5.tgz 1140ms (cache hit)
+599 http cache https://registry.npmjs.org/minipass/-/minipass-7.1.3.tgz 1154ms (cache hit)
+600 http cache https://registry.npmjs.org/cookie/-/cookie-1.1.1.tgz 1173ms (cache hit)
+601 http cache https://registry.npmjs.org/brace-expansion/-/brace-expansion-1.1.14.tgz 1172ms (cache hit)
+602 http cache https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz 1171ms (cache hit)
+603 http cache https://registry.npmjs.org/glob/-/glob-13.0.6.tgz 1167ms (cache hit)
+604 http cache https://registry.npmjs.org/ajv/-/ajv-6.15.0.tgz 1141ms (cache hit)
+605 http cache https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-5.0.3.tgz 907ms (cache hit)
+606 http cache https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 768ms (cache hit)
+607 http cache https://registry.npmjs.org/glob/-/glob-7.2.3.tgz 910ms (cache hit)
+608 http cache https://registry.npmjs.org/citty/-/citty-0.2.2.tgz 908ms (cache hit)
+609 http cache https://registry.npmjs.org/process-warning/-/process-warning-4.0.1.tgz 774ms (cache hit)
+610 http cache https://registry.npmjs.org/minipass/-/minipass-3.3.6.tgz 779ms (cache hit)
+611 http cache https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.5.tgz 770ms (cache hit)
+612 http cache https://registry.npmjs.org/tinyexec/-/tinyexec-0.3.2.tgz 763ms (cache hit)
+613 http cache https://registry.npmjs.org/minipass/-/minipass-3.3.6.tgz 770ms (cache hit)
+614 http cache https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz 769ms (cache hit)
+615 http cache https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz 768ms (cache hit)
+616 http cache https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz 766ms (cache hit)
+617 http cache https://registry.npmjs.org/minimatch/-/minimatch-10.2.5.tgz 759ms (cache hit)
+618 http cache https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz 752ms (cache hit)
+619 http cache https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz 763ms (cache hit)
+620 http cache https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz 755ms (cache hit)
+621 http cache https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz 759ms (cache hit)
+622 http cache https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz 757ms (cache hit)
+623 http cache https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz 628ms (cache hit)
+624 http cache https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz 330ms (cache hit)
+625 http cache https://registry.npmjs.org/minipass/-/minipass-5.0.0.tgz 334ms (cache hit)
+626 http fetch GET 200 https://registry.npmjs.org/wrappy 3030ms (cache revalidated)
+627 silly packumentCache corgi:https://registry.npmjs.org/wrappy set size:3160 disposed:false
+628 http fetch GET 200 https://registry.npmjs.org/yaml 3034ms (cache revalidated)
+629 silly packumentCache corgi:https://registry.npmjs.org/yaml set size:160603 disposed:false
+630 http fetch GET 200 https://registry.npmjs.org/zod 3045ms (cache revalidated)
+631 silly packumentCache corgi:https://registry.npmjs.org/zod set size:1017535 disposed:false
+632 http fetch GET 200 https://registry.npmjs.org/vary 3052ms (cache revalidated)
+633 silly packumentCache corgi:https://registry.npmjs.org/vary set size:4471 disposed:false
+634 http fetch GET 200 https://registry.npmjs.org/xtend 3058ms (cache revalidated)
+635 silly packumentCache corgi:https://registry.npmjs.org/xtend set size:10054 disposed:false
+636 http fetch GET 200 https://registry.npmjs.org/ws 3061ms (cache revalidated)
+637 silly packumentCache corgi:https://registry.npmjs.org/ws set size:195276 disposed:false
+638 http fetch GET 200 https://registry.npmjs.org/vite 3078ms (cache revalidated)
+639 silly packumentCache corgi:https://registry.npmjs.org/vite set size:2234939 disposed:false
+640 http cache https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz 123ms (cache hit)
+641 http cache https://registry.npmjs.org/yaml/-/yaml-2.8.3.tgz 120ms (cache hit)
+642 http cache https://registry.npmjs.org/zod/-/zod-3.25.76.tgz 113ms (cache hit)
+643 http fetch GET 200 https://registry.npmjs.org/undici-types 3170ms (cache revalidated)
+644 silly packumentCache corgi:https://registry.npmjs.org/undici-types set size:67338 disposed:false
+645 http fetch GET 200 https://registry.npmjs.org/toidentifier 3173ms (cache revalidated)
+646 silly packumentCache corgi:https://registry.npmjs.org/toidentifier set size:4413 disposed:false
+647 http fetch GET 200 https://registry.npmjs.org/typescript 3198ms (cache revalidated)
+648 silly packumentCache corgi:https://registry.npmjs.org/typescript set size:8581083 disposed:false
+649 http cache https://registry.npmjs.org/vary/-/vary-1.1.2.tgz 222ms (cache hit)
+650 http cache https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz 224ms (cache hit)
+651 http cache https://registry.npmjs.org/ws/-/ws-8.18.3.tgz 221ms (cache hit)
+652 http fetch GET 200 https://registry.npmjs.org/uuid 3285ms (cache revalidated)
+653 silly packumentCache corgi:https://registry.npmjs.org/uuid set size:80515 disposed:false
+654 http fetch GET 200 https://registry.npmjs.org/word-wrap 3326ms (cache revalidated)
+655 silly packumentCache corgi:https://registry.npmjs.org/word-wrap set size:9507 disposed:false
+656 http fetch GET 200 https://registry.npmjs.org/yocto-queue 3330ms (cache revalidated)
+657 silly packumentCache corgi:https://registry.npmjs.org/yocto-queue set size:8119 disposed:false
+658 http fetch GET 200 https://registry.npmjs.org/why-is-node-running 3329ms (cache revalidated)
+659 silly packumentCache corgi:https://registry.npmjs.org/why-is-node-running set size:21492 disposed:false
+660 http cache https://registry.npmjs.org/vite/-/vite-7.3.2.tgz 225ms (cache hit)
+661 http fetch GET 200 https://registry.npmjs.org/wide-align 3336ms (cache revalidated)
+662 silly packumentCache corgi:https://registry.npmjs.org/wide-align set size:6429 disposed:false
+663 http fetch GET 200 https://registry.npmjs.org/yallist 3353ms (cache revalidated)
+664 silly packumentCache corgi:https://registry.npmjs.org/yallist set size:13036 disposed:false
+665 http cache https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz 321ms (cache hit)
+666 http cache https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz 321ms (cache hit)
+667 http fetch GET 200 https://registry.npmjs.org/which 3508ms (cache revalidated)
+668 silly packumentCache corgi:https://registry.npmjs.org/which set size:28134 disposed:false
+669 http cache https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 248ms (cache hit)
+670 http cache https://registry.npmjs.org/uuid/-/uuid-8.3.2.tgz 237ms (cache hit)
+671 http fetch GET 200 https://registry.npmjs.org/type-check 3536ms (cache revalidated)
+672 silly packumentCache corgi:https://registry.npmjs.org/type-check set size:4902 disposed:false
+673 http fetch GET 200 https://registry.npmjs.org/webidl-conversions 3540ms (cache revalidated)
+674 silly packumentCache corgi:https://registry.npmjs.org/webidl-conversions set size:14625 disposed:false
+675 http fetch GET 200 https://registry.npmjs.org/util-deprecate 3540ms (cache revalidated)
+676 silly packumentCache corgi:https://registry.npmjs.org/util-deprecate set size:1568 disposed:false
+677 http fetch GET 200 https://registry.npmjs.org/vite-node 3544ms (cache revalidated)
+678 silly packumentCache corgi:https://registry.npmjs.org/vite-node set size:453359 disposed:false
+679 http fetch GET 200 https://registry.npmjs.org/vitest 3551ms (cache revalidated)
+680 silly packumentCache corgi:https://registry.npmjs.org/vitest set size:1224482 disposed:false
+681 http cache https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.5.tgz 246ms (cache hit)
+682 http cache https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz 245ms (cache hit)
+683 http cache https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz 243ms (cache hit)
+684 http cache https://registry.npmjs.org/wide-align/-/wide-align-1.1.5.tgz 242ms (cache hit)
+685 http fetch GET 200 https://registry.npmjs.org/tinyglobby 3584ms (cache revalidated)
+686 silly packumentCache corgi:https://registry.npmjs.org/tinyglobby set size:18884 disposed:false
+687 http cache https://registry.npmjs.org/yallist/-/yallist-4.0.0.tgz 242ms (cache hit)
+688 http cache https://registry.npmjs.org/which/-/which-2.0.2.tgz 89ms (cache hit)
+689 http fetch GET 200 https://registry.npmjs.org/uri-js 3598ms (cache revalidated)
+690 silly packumentCache corgi:https://registry.npmjs.org/uri-js set size:14694 disposed:false
+691 http fetch GET 200 https://registry.npmjs.org/tr46 3610ms (cache revalidated)
+692 silly packumentCache corgi:https://registry.npmjs.org/tr46 set size:18931 disposed:false
+693 http cache https://registry.npmjs.org/type-check/-/type-check-0.4.0.tgz 92ms (cache hit)
+694 http cache https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-3.0.1.tgz 91ms (cache hit)
+695 http cache https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 91ms (cache hit)
+696 http cache https://registry.npmjs.org/vite-node/-/vite-node-3.2.4.tgz 86ms (cache hit)
+697 http cache https://registry.npmjs.org/vitest/-/vitest-3.2.4.tgz 73ms (cache hit)
+698 http fetch GET 200 https://registry.npmjs.org/toad-cache 3640ms (cache revalidated)
+699 silly packumentCache corgi:https://registry.npmjs.org/toad-cache set size:45733 disposed:false
+700 http cache https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.16.tgz 65ms (cache hit)
+701 http cache https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz 65ms (cache hit)
+702 http cache https://registry.npmjs.org/tr46/-/tr46-0.0.3.tgz 61ms (cache hit)
+703 http cache https://registry.npmjs.org/toad-cache/-/toad-cache-3.7.0.tgz 42ms (cache hit)
+704 http fetch GET 200 https://registry.npmjs.org/tsx 3787ms (cache revalidated)
+705 silly packumentCache corgi:https://registry.npmjs.org/tsx set size:122280 disposed:false
+706 http fetch GET 200 https://registry.npmjs.org/supports-color 3790ms (cache revalidated)
+707 silly packumentCache corgi:https://registry.npmjs.org/supports-color set size:54084 disposed:false
+708 http fetch GET 200 https://registry.npmjs.org/tinyrainbow 3799ms (cache revalidated)
+709 silly packumentCache corgi:https://registry.npmjs.org/tinyrainbow set size:8976 disposed:false
+710 http fetch GET 200 https://registry.npmjs.org/tinypool 3809ms (cache revalidated)
+711 silly packumentCache corgi:https://registry.npmjs.org/tinypool set size:42070 disposed:false
+712 http cache https://registry.npmjs.org/tsx/-/tsx-4.21.0.tgz 34ms (cache hit)
+713 http cache https://registry.npmjs.org/supports-color/-/supports-color-7.2.0.tgz 31ms (cache hit)
+714 http fetch GET 200 https://registry.npmjs.org/tar 3828ms (cache revalidated)
+715 silly packumentCache corgi:https://registry.npmjs.org/tar set size:199254 disposed:false
+716 http cache https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-2.0.0.tgz 39ms (cache hit)
+717 http fetch GET 200 https://registry.npmjs.org/string_decoder 3845ms (cache revalidated)
+718 silly packumentCache corgi:https://registry.npmjs.org/string_decoder set size:11185 disposed:false
+719 http cache https://registry.npmjs.org/tinypool/-/tinypool-1.1.1.tgz 42ms (cache hit)
+720 http cache https://registry.npmjs.org/tar/-/tar-6.2.1.tgz 34ms (cache hit)
+721 http fetch GET 200 https://registry.npmjs.org/thread-stream 3880ms (cache revalidated)
+722 silly packumentCache corgi:https://registry.npmjs.org/thread-stream set size:62024 disposed:false
+723 http cache https://registry.npmjs.org/string_decoder/-/string_decoder-1.3.0.tgz 36ms (cache hit)
+724 http fetch GET 200 https://registry.npmjs.org/strip-ansi 3897ms (cache revalidated)
+725 silly packumentCache corgi:https://registry.npmjs.org/strip-ansi set size:19300 disposed:false
+726 http cache https://registry.npmjs.org/thread-stream/-/thread-stream-3.1.0.tgz 30ms (cache hit)
+727 http cache https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz 25ms (cache hit)
+728 http fetch GET 200 https://registry.npmjs.org/string-width 3975ms (cache revalidated)
+729 silly packumentCache corgi:https://registry.npmjs.org/string-width set size:31752 disposed:false
+730 http fetch GET 200 https://registry.npmjs.org/whatwg-url 4000ms (cache revalidated)
+731 silly packumentCache corgi:https://registry.npmjs.org/whatwg-url set size:68126 disposed:false
+732 http cache https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz 23ms (cache hit)
+733 http cache https://registry.npmjs.org/whatwg-url/-/whatwg-url-5.0.0.tgz 24ms (cache hit)
+734 http fetch GET 200 https://registry.npmjs.org/strip-literal 4180ms (cache revalidated)
+735 silly packumentCache corgi:https://registry.npmjs.org/strip-literal set size:22256 disposed:false
+736 http fetch GET 200 https://registry.npmjs.org/tinybench 4184ms (cache revalidated)
+737 silly packumentCache corgi:https://registry.npmjs.org/tinybench set size:54510 disposed:false
+738 http cache https://registry.npmjs.org/strip-literal/-/strip-literal-3.1.0.tgz 16ms (cache hit)
+739 http cache https://registry.npmjs.org/tinybench/-/tinybench-2.9.0.tgz 14ms (cache hit)
+740 http fetch GET 200 https://registry.npmjs.org/statuses 4206ms (cache revalidated)
+741 silly packumentCache corgi:https://registry.npmjs.org/statuses set size:11691 disposed:false
+742 http fetch GET 200 https://registry.npmjs.org/std-env 4219ms (cache revalidated)
+743 silly packumentCache corgi:https://registry.npmjs.org/std-env set size:41890 disposed:false
+744 http fetch GET 200 https://registry.npmjs.org/stackback 4222ms (cache revalidated)
+745 silly packumentCache corgi:https://registry.npmjs.org/stackback set size:1083 disposed:false
+746 http cache https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz 24ms (cache hit)
+747 http cache https://registry.npmjs.org/std-env/-/std-env-3.10.0.tgz 23ms (cache hit)
+748 http cache https://registry.npmjs.org/stackback/-/stackback-0.0.2.tgz 29ms (cache hit)
+749 http fetch GET 200 https://registry.npmjs.org/socket.io-parser 4279ms (cache revalidated)
+750 silly packumentCache corgi:https://registry.npmjs.org/socket.io-parser set size:66292 disposed:false
+751 http cache https://registry.npmjs.org/socket.io-parser/-/socket.io-parser-4.2.6.tgz 16ms (cache hit)
+752 http fetch GET 200 https://registry.npmjs.org/tinyspy 4308ms (cache revalidated)
+753 silly packumentCache corgi:https://registry.npmjs.org/tinyspy set size:66055 disposed:false
+754 http fetch GET 200 https://registry.npmjs.org/signal-exit 4306ms (cache revalidated)
+755 silly packumentCache corgi:https://registry.npmjs.org/signal-exit set size:21300 disposed:false
+756 http fetch GET 200 https://registry.npmjs.org/source-map-js 4310ms (cache revalidated)
+757 silly packumentCache corgi:https://registry.npmjs.org/source-map-js set size:7731 disposed:false
+758 http cache https://registry.npmjs.org/tinyspy/-/tinyspy-4.0.4.tgz 24ms (cache hit)
+759 http cache https://registry.npmjs.org/signal-exit/-/signal-exit-3.0.7.tgz 22ms (cache hit)
+760 http cache https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 21ms (cache hit)
+761 http fetch GET 200 https://registry.npmjs.org/socket.io 4702ms (cache revalidated)
+762 silly packumentCache corgi:https://registry.npmjs.org/socket.io set size:167232 disposed:false
+763 http fetch GET 200 https://registry.npmjs.org/shebang-command 4706ms (cache revalidated)
+764 silly packumentCache corgi:https://registry.npmjs.org/shebang-command set size:3464 disposed:false
+765 http fetch GET 200 https://registry.npmjs.org/setprototypeof 4709ms (cache revalidated)
+766 silly packumentCache corgi:https://registry.npmjs.org/setprototypeof set size:5524 disposed:false
+767 http fetch GET 200 https://registry.npmjs.org/safe-buffer 4709ms (cache revalidated)
+768 silly packumentCache corgi:https://registry.npmjs.org/safe-buffer set size:9110 disposed:false
+769 http fetch GET 200 https://registry.npmjs.org/rimraf 4710ms (cache revalidated)
+770 silly packumentCache corgi:https://registry.npmjs.org/rimraf set size:87794 disposed:false
+771 http fetch GET 200 https://registry.npmjs.org/sonic-boom 4716ms (cache revalidated)
+772 silly packumentCache corgi:https://registry.npmjs.org/sonic-boom set size:89718 disposed:false
+773 http fetch GET 200 https://registry.npmjs.org/shebang-regex 4717ms (cache revalidated)
+774 silly packumentCache corgi:https://registry.npmjs.org/shebang-regex set size:4332 disposed:false
+775 http fetch GET 200 https://registry.npmjs.org/set-cookie-parser 4719ms (cache revalidated)
+776 silly packumentCache corgi:https://registry.npmjs.org/set-cookie-parser set size:35537 disposed:false
+777 http fetch GET 200 https://registry.npmjs.org/set-blocking 4721ms (cache revalidated)
+778 silly packumentCache corgi:https://registry.npmjs.org/set-blocking set size:1343 disposed:false
+779 http fetch GET 200 https://registry.npmjs.org/socket.io-adapter 4723ms (cache revalidated)
+780 silly packumentCache corgi:https://registry.npmjs.org/socket.io-adapter set size:35692 disposed:false
+781 http fetch GET 200 https://registry.npmjs.org/standard-as-callback 4728ms (cache revalidated)
+782 silly packumentCache corgi:https://registry.npmjs.org/standard-as-callback set size:9572 disposed:false
+783 http fetch GET 200 https://registry.npmjs.org/safe-stable-stringify 4725ms (cache revalidated)
+784 silly packumentCache corgi:https://registry.npmjs.org/safe-stable-stringify set size:20469 disposed:false
+785 http fetch GET 200 https://registry.npmjs.org/split2 4730ms (cache revalidated)
+786 silly packumentCache corgi:https://registry.npmjs.org/split2 set size:21670 disposed:false
+787 http fetch GET 200 https://registry.npmjs.org/rollup 4735ms (cache revalidated)
+788 silly packumentCache corgi:https://registry.npmjs.org/rollup set size:2560065 disposed:false
+789 http fetch GET 200 https://registry.npmjs.org/siginfo 4774ms (cache revalidated)
+790 silly packumentCache corgi:https://registry.npmjs.org/siginfo set size:3068 disposed:false
+791 http fetch GET 200 https://registry.npmjs.org/readable-stream 4795ms (cache revalidated)
+792 silly packumentCache corgi:https://registry.npmjs.org/readable-stream set size:120297 disposed:false
+793 http cache https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz 145ms (cache hit)
+794 http cache https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz 144ms (cache hit)
+795 http cache https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz 138ms (cache hit)
+796 http cache https://registry.npmjs.org/socket.io/-/socket.io-4.8.3.tgz 153ms (cache hit)
+797 http cache https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz 140ms (cache hit)
+798 http cache https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz 145ms (cache hit)
+799 http cache https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 147ms (cache hit)
+800 http cache https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.2.tgz 140ms (cache hit)
+801 http cache https://registry.npmjs.org/set-blocking/-/set-blocking-2.0.0.tgz 140ms (cache hit)
+802 http cache https://registry.npmjs.org/socket.io-adapter/-/socket.io-adapter-2.5.6.tgz 139ms (cache hit)
+803 http fetch GET 200 https://registry.npmjs.org/pump 4855ms (cache revalidated)
+804 silly packumentCache corgi:https://registry.npmjs.org/pump set size:14969 disposed:false
+805 http cache https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz 139ms (cache hit)
+806 http cache https://registry.npmjs.org/standard-as-callback/-/standard-as-callback-2.1.0.tgz 141ms (cache hit)
+807 http cache https://registry.npmjs.org/split2/-/split2-4.2.0.tgz 139ms (cache hit)
+808 http cache https://registry.npmjs.org/rollup/-/rollup-4.60.2.tgz 101ms (cache hit)
+809 http cache https://registry.npmjs.org/siginfo/-/siginfo-2.0.0.tgz 101ms (cache hit)
+810 http fetch GET 200 https://registry.npmjs.org/readdirp 4887ms (cache revalidated)
+811 silly packumentCache corgi:https://registry.npmjs.org/readdirp set size:47123 disposed:false
+812 http cache https://registry.npmjs.org/readable-stream/-/readable-stream-3.6.2.tgz 112ms (cache hit)
+813 http cache https://registry.npmjs.org/pump/-/pump-3.0.4.tgz 61ms (cache hit)
+814 http cache https://registry.npmjs.org/readdirp/-/readdirp-4.1.2.tgz 44ms (cache hit)
+815 http fetch GET 200 https://registry.npmjs.org/secure-json-parse 4942ms (cache revalidated)
+816 silly packumentCache corgi:https://registry.npmjs.org/secure-json-parse set size:22894 disposed:false
+817 http fetch GET 200 https://registry.npmjs.org/reusify 4945ms (cache revalidated)
+818 silly packumentCache corgi:https://registry.npmjs.org/reusify set size:3975 disposed:false
+819 http fetch GET 200 https://registry.npmjs.org/ret 4959ms (cache revalidated)
+820 silly packumentCache corgi:https://registry.npmjs.org/ret set size:23300 disposed:false
+821 http cache https://registry.npmjs.org/secure-json-parse/-/secure-json-parse-4.1.0.tgz 34ms (cache hit)
+822 http cache https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz 32ms (cache hit)
+823 http cache https://registry.npmjs.org/ret/-/ret-0.5.0.tgz 49ms (cache hit)
+824 http fetch GET 200 https://registry.npmjs.org/rfdc 5013ms (cache revalidated)
+825 silly packumentCache corgi:https://registry.npmjs.org/rfdc set size:19974 disposed:false
+826 http fetch GET 200 https://registry.npmjs.org/require-from-string 5013ms (cache revalidated)
+827 silly packumentCache corgi:https://registry.npmjs.org/require-from-string set size:5222 disposed:false
+828 http fetch GET 200 https://registry.npmjs.org/safe-regex2 5017ms (cache revalidated)
+829 silly packumentCache corgi:https://registry.npmjs.org/safe-regex2 set size:8750 disposed:false
+830 http fetch GET 200 https://registry.npmjs.org/redis-parser 5020ms (cache revalidated)
+831 silly packumentCache corgi:https://registry.npmjs.org/redis-parser set size:12956 disposed:false
+832 http fetch GET 200 https://registry.npmjs.org/redis-errors 5033ms (cache revalidated)
+833 silly packumentCache corgi:https://registry.npmjs.org/redis-errors set size:2006 disposed:false
+834 http fetch GET 200 https://registry.npmjs.org/prisma 5093ms (cache revalidated)
+835 silly packumentCache corgi:https://registry.npmjs.org/prisma set size:22807338 disposed:false
+836 http fetch GET 200 https://registry.npmjs.org/punycode 5368ms (cache revalidated)
+837 silly packumentCache corgi:https://registry.npmjs.org/punycode set size:22438 disposed:false
+838 http fetch GET 200 https://registry.npmjs.org/postcss 5373ms (cache revalidated)
+839 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:343029 disposed:false
+840 http fetch GET 200 https://registry.npmjs.org/pure-rand 5387ms (cache revalidated)
+841 silly packumentCache corgi:https://registry.npmjs.org/pure-rand set size:80153 disposed:false
+842 http fetch GET 200 https://registry.npmjs.org/picomatch 5383ms (cache revalidated)
+843 silly packumentCache corgi:https://registry.npmjs.org/picomatch set size:44414 disposed:false
+844 http fetch GET 200 https://registry.npmjs.org/postgres-bytea 5387ms (cache revalidated)
+845 silly packumentCache corgi:https://registry.npmjs.org/postgres-bytea set size:4429 disposed:false
+846 http fetch GET 200 https://registry.npmjs.org/rc9 5394ms (cache revalidated)
+847 silly packumentCache corgi:https://registry.npmjs.org/rc9 set size:35090 disposed:false
+848 http fetch GET 200 https://registry.npmjs.org/postgres-array 5391ms (cache revalidated)
+849 silly packumentCache corgi:https://registry.npmjs.org/postgres-array set size:10732 disposed:false
+850 http fetch GET 200 https://registry.npmjs.org/postgres-interval 5395ms (cache revalidated)
+851 silly packumentCache corgi:https://registry.npmjs.org/postgres-interval set size:14260 disposed:false
+852 http cache https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz 393ms (cache hit)
+853 http cache https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz 395ms (cache hit)
+854 http cache https://registry.npmjs.org/safe-regex2/-/safe-regex2-5.1.1.tgz 393ms (cache hit)
+855 http cache https://registry.npmjs.org/redis-parser/-/redis-parser-3.0.0.tgz 388ms (cache hit)
+856 http cache https://registry.npmjs.org/redis-errors/-/redis-errors-1.2.0.tgz 390ms (cache hit)
+857 http cache https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz 76ms (cache hit)
+858 http cache https://registry.npmjs.org/postcss/-/postcss-8.5.13.tgz 69ms (cache hit)
+859 http cache https://registry.npmjs.org/pure-rand/-/pure-rand-6.1.0.tgz 66ms (cache hit)
+860 http cache https://registry.npmjs.org/picomatch/-/picomatch-4.0.4.tgz 64ms (cache hit)
+861 http cache https://registry.npmjs.org/postgres-bytea/-/postgres-bytea-1.0.1.tgz 64ms (cache hit)
+862 http cache https://registry.npmjs.org/rc9/-/rc9-2.1.2.tgz 63ms (cache hit)
+863 http cache https://registry.npmjs.org/postgres-interval/-/postgres-interval-1.2.0.tgz 57ms (cache hit)
+864 http cache https://registry.npmjs.org/postgres-array/-/postgres-array-2.0.0.tgz 62ms (cache hit)
+865 http fetch GET 200 https://registry.npmjs.org/picocolors 5498ms (cache revalidated)
+866 silly packumentCache corgi:https://registry.npmjs.org/picocolors set size:5887 disposed:false
+867 http fetch GET 200 https://registry.npmjs.org/resolve-pkg-maps 5526ms (cache revalidated)
+868 silly packumentCache corgi:https://registry.npmjs.org/resolve-pkg-maps set size:1679 disposed:false
+869 http fetch GET 200 https://registry.npmjs.org/real-require 5532ms (cache revalidated)
+870 silly packumentCache corgi:https://registry.npmjs.org/real-require set size:4203 disposed:false
+871 http fetch GET 200 https://registry.npmjs.org/quick-format-unescaped 5537ms (cache revalidated)
+872 silly packumentCache corgi:https://registry.npmjs.org/quick-format-unescaped set size:19617 disposed:false
+873 http cache https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 34ms (cache hit)
+874 http cache https://registry.npmjs.org/resolve-pkg-maps/-/resolve-pkg-maps-1.0.0.tgz 32ms (cache hit)
+875 http cache https://registry.npmjs.org/real-require/-/real-require-0.2.0.tgz 31ms (cache hit)
+876 http cache https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz 29ms (cache hit)
+877 http fetch GET 200 https://registry.npmjs.org/prelude-ls 5603ms (cache revalidated)
+878 silly packumentCache corgi:https://registry.npmjs.org/prelude-ls set size:10152 disposed:false
+879 http cache https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz 19ms (cache hit)
+880 http fetch GET 200 https://registry.npmjs.org/resolve-from 5644ms (cache revalidated)
+881 silly packumentCache corgi:https://registry.npmjs.org/resolve-from set size:4357 disposed:false
+882 http cache https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz 19ms (cache hit)
+883 http fetch GET 200 https://registry.npmjs.org/pg-protocol 5714ms (cache revalidated)
+884 silly packumentCache corgi:https://registry.npmjs.org/pg-protocol set size:26181 disposed:false
+885 http fetch GET 200 https://registry.npmjs.org/pgpass 5732ms (cache revalidated)
+886 silly packumentCache corgi:https://registry.npmjs.org/pgpass set size:10173 disposed:false
+887 http cache https://registry.npmjs.org/pg-protocol/-/pg-protocol-1.13.0.tgz 30ms (cache hit)
+888 http fetch GET 200 https://registry.npmjs.org/pg-cloudflare 5753ms (cache revalidated)
+889 silly packumentCache corgi:https://registry.npmjs.org/pg-cloudflare set size:5405 disposed:false
+890 http fetch GET 200 https://registry.npmjs.org/pino 5764ms (cache revalidated)
+891 silly packumentCache corgi:https://registry.npmjs.org/pino set size:548482 disposed:false
+892 http fetch GET 200 https://registry.npmjs.org/postgres-date 5776ms (cache revalidated)
+893 silly packumentCache corgi:https://registry.npmjs.org/postgres-date set size:13582 disposed:false
+894 http fetch GET 200 https://registry.npmjs.org/pkg-types 5784ms (cache revalidated)
+895 silly packumentCache corgi:https://registry.npmjs.org/pkg-types set size:36838 disposed:false
+896 http fetch GET 200 https://registry.npmjs.org/pino-std-serializers 5787ms (cache revalidated)
+897 silly packumentCache corgi:https://registry.npmjs.org/pino-std-serializers set size:45608 disposed:false
+898 http fetch GET 200 https://registry.npmjs.org/pino-pretty 5802ms (cache revalidated)
+899 silly packumentCache corgi:https://registry.npmjs.org/pino-pretty set size:160102 disposed:false
+900 http fetch GET 200 https://registry.npmjs.org/pg 5806ms (cache revalidated)
+901 silly packumentCache corgi:https://registry.npmjs.org/pg set size:236421 disposed:false
+902 http cache https://registry.npmjs.org/pgpass/-/pgpass-1.0.5.tgz 79ms (cache hit)
+903 http fetch GET 200 https://registry.npmjs.org/perfect-debounce 5812ms (cache revalidated)
+904 silly packumentCache corgi:https://registry.npmjs.org/perfect-debounce set size:13604 disposed:false
+905 http fetch GET 200 https://registry.npmjs.org/pg-types 5815ms (cache revalidated)
+906 silly packumentCache corgi:https://registry.npmjs.org/pg-types set size:24552 disposed:false
+907 http fetch GET 200 https://registry.npmjs.org/pg-int8 5819ms (cache revalidated)
+908 silly packumentCache corgi:https://registry.npmjs.org/pg-int8 set size:1242 disposed:false
+909 http fetch GET 200 https://registry.npmjs.org/once 5819ms (cache revalidated)
+910 silly packumentCache corgi:https://registry.npmjs.org/once set size:3871 disposed:false
+911 http cache https://registry.npmjs.org/pg-cloudflare/-/pg-cloudflare-1.3.0.tgz 90ms (cache hit)
+912 http fetch GET 200 https://registry.npmjs.org/parent-module 5858ms (cache revalidated)
+913 silly packumentCache corgi:https://registry.npmjs.org/parent-module set size:8563 disposed:false
+914 http cache https://registry.npmjs.org/pino/-/pino-9.14.0.tgz 94ms (cache hit)
+915 http cache https://registry.npmjs.org/postgres-date/-/postgres-date-1.0.7.tgz 93ms (cache hit)
+916 http cache https://registry.npmjs.org/pkg-types/-/pkg-types-2.3.1.tgz 91ms (cache hit)
+917 http cache https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz 90ms (cache hit)
+918 http fetch GET 200 https://registry.npmjs.org/object-assign 5890ms (cache revalidated)
+919 silly packumentCache corgi:https://registry.npmjs.org/object-assign set size:9572 disposed:false
+920 http fetch GET 200 https://registry.npmjs.org/pathval 5895ms (cache revalidated)
+921 silly packumentCache corgi:https://registry.npmjs.org/pathval set size:10052 disposed:false
+922 http cache https://registry.npmjs.org/pino-pretty/-/pino-pretty-13.1.3.tgz 97ms (cache hit)
+923 http cache https://registry.npmjs.org/pg/-/pg-8.20.0.tgz 92ms (cache hit)
+924 http cache https://registry.npmjs.org/pg-types/-/pg-types-2.2.0.tgz 91ms (cache hit)
+925 http cache https://registry.npmjs.org/perfect-debounce/-/perfect-debounce-1.0.0.tgz 94ms (cache hit)
+926 http cache https://registry.npmjs.org/pg-int8/-/pg-int8-1.0.1.tgz 90ms (cache hit)
+927 http cache https://registry.npmjs.org/once/-/once-1.4.0.tgz 88ms (cache hit)
+928 http cache https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz 69ms (cache hit)
+929 http cache https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 50ms (cache hit)
+930 http cache https://registry.npmjs.org/pathval/-/pathval-2.0.1.tgz 49ms (cache hit)
+931 http fetch GET 200 https://registry.npmjs.org/path-key 6013ms (cache revalidated)
+932 silly packumentCache corgi:https://registry.npmjs.org/path-key set size:7889 disposed:false
+933 http fetch GET 200 https://registry.npmjs.org/pg-pool 6027ms (cache revalidated)
+934 silly packumentCache corgi:https://registry.npmjs.org/pg-pool set size:59853 disposed:false
+935 http fetch GET 200 https://registry.npmjs.org/path-scurry 6028ms (cache revalidated)
+936 silly packumentCache corgi:https://registry.npmjs.org/path-scurry set size:42512 disposed:false
+937 http fetch GET 200 https://registry.npmjs.org/path-exists 6043ms (cache revalidated)
+938 silly packumentCache corgi:https://registry.npmjs.org/path-exists set size:5428 disposed:false
+939 http fetch GET 200 https://registry.npmjs.org/p-locate 6044ms (cache revalidated)
+940 silly packumentCache corgi:https://registry.npmjs.org/p-locate set size:10209 disposed:false
+941 http cache https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz 38ms (cache hit)
+942 http fetch GET 200 https://registry.npmjs.org/ohash 6051ms (cache revalidated)
+943 silly packumentCache corgi:https://registry.npmjs.org/ohash set size:28266 disposed:false
+944 http fetch GET 200 https://registry.npmjs.org/optionator 6071ms (cache revalidated)
+945 silly packumentCache corgi:https://registry.npmjs.org/optionator set size:17570 disposed:false
+946 http cache https://registry.npmjs.org/pg-pool/-/pg-pool-3.13.0.tgz 48ms (cache hit)
+947 http cache https://registry.npmjs.org/path-scurry/-/path-scurry-2.0.2.tgz 46ms (cache hit)
+948 http fetch GET 200 https://registry.npmjs.org/on-exit-leak-free 6095ms (cache revalidated)
+949 silly packumentCache corgi:https://registry.npmjs.org/on-exit-leak-free set size:9148 disposed:false
+950 http fetch GET 200 https://registry.npmjs.org/pg-connection-string 6101ms (cache revalidated)
+951 silly packumentCache corgi:https://registry.npmjs.org/pg-connection-string set size:26472 disposed:false
+952 http cache https://registry.npmjs.org/path-exists/-/path-exists-4.0.0.tgz 62ms (cache hit)
+953 http fetch GET 200 https://registry.npmjs.org/nanoid 6102ms (cache revalidated)
+954 silly packumentCache corgi:https://registry.npmjs.org/nanoid set size:148276 disposed:false
+955 http cache https://registry.npmjs.org/p-locate/-/p-locate-5.0.0.tgz 66ms (cache hit)
+956 http cache https://registry.npmjs.org/ohash/-/ohash-2.0.11.tgz 64ms (cache hit)
+957 http fetch GET 200 https://registry.npmjs.org/openapi-types 6125ms (cache revalidated)
+958 silly packumentCache corgi:https://registry.npmjs.org/openapi-types set size:48363 disposed:false
+959 http cache https://registry.npmjs.org/optionator/-/optionator-0.9.4.tgz 63ms (cache hit)
+960 http fetch GET 200 https://registry.npmjs.org/obliterator 6141ms (cache revalidated)
+961 silly packumentCache corgi:https://registry.npmjs.org/obliterator set size:17271 disposed:false
+962 http cache https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz 59ms (cache hit)
+963 http cache https://registry.npmjs.org/pg-connection-string/-/pg-connection-string-2.12.0.tgz 58ms (cache hit)
+964 http fetch GET 200 https://registry.npmjs.org/negotiator 6155ms (cache revalidated)
+965 silly packumentCache corgi:https://registry.npmjs.org/negotiator set size:17698 disposed:false
+966 http cache https://registry.npmjs.org/nanoid/-/nanoid-3.3.12.tgz 54ms (cache hit)
+967 http fetch GET 200 https://registry.npmjs.org/nypm 6161ms (cache revalidated)
+968 silly packumentCache corgi:https://registry.npmjs.org/nypm set size:34454 disposed:false
+969 http cache https://registry.npmjs.org/openapi-types/-/openapi-types-12.1.3.tgz 54ms (cache hit)
+970 http cache https://registry.npmjs.org/obliterator/-/obliterator-2.0.5.tgz 55ms (cache hit)
+971 http cache https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 51ms (cache hit)
+972 http fetch GET 200 https://registry.npmjs.org/mkdirp 6208ms (cache revalidated)
+973 silly packumentCache corgi:https://registry.npmjs.org/mkdirp set size:49417 disposed:false
+974 http cache https://registry.npmjs.org/nypm/-/nypm-0.6.6.tgz 52ms (cache hit)
+975 http fetch GET 200 https://registry.npmjs.org/minimist 6241ms (cache revalidated)
+976 silly packumentCache corgi:https://registry.npmjs.org/minimist set size:29263 disposed:false
+977 http cache https://registry.npmjs.org/mkdirp/-/mkdirp-1.0.4.tgz 43ms (cache hit)
+978 http cache https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz 36ms (cache hit)
+979 http fetch GET 200 https://registry.npmjs.org/npmlog 6341ms (cache revalidated)
+980 silly packumentCache corgi:https://registry.npmjs.org/npmlog set size:29337 disposed:false
+981 http fetch GET 200 https://registry.npmjs.org/nopt 6353ms (cache revalidated)
+982 silly packumentCache corgi:https://registry.npmjs.org/nopt set size:28082 disposed:false
+983 http fetch GET 200 https://registry.npmjs.org/ms 6366ms (cache revalidated)
+984 silly packumentCache corgi:https://registry.npmjs.org/ms set size:29397 disposed:false
+985 http cache https://registry.npmjs.org/npmlog/-/npmlog-5.0.1.tgz 30ms (cache hit)
+986 http fetch GET 200 https://registry.npmjs.org/node-fetch 6373ms (cache revalidated)
+987 silly packumentCache corgi:https://registry.npmjs.org/node-fetch set size:137975 disposed:false
+988 http cache https://registry.npmjs.org/nopt/-/nopt-5.0.0.tgz 32ms (cache hit)
+989 http fetch GET 200 https://registry.npmjs.org/node-gyp-build-optional-packages 6393ms (cache revalidated)
+990 silly packumentCache corgi:https://registry.npmjs.org/node-gyp-build-optional-packages set size:29323 disposed:false
+991 http fetch GET 200 https://registry.npmjs.org/node-fetch-native 6403ms (cache revalidated)
+992 silly packumentCache corgi:https://registry.npmjs.org/node-fetch-native set size:39933 disposed:false
+993 http cache https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 39ms (cache hit)
+994 http cache https://registry.npmjs.org/node-fetch/-/node-fetch-2.7.0.tgz 35ms (cache hit)
+995 http fetch GET 200 https://registry.npmjs.org/pathe 6426ms (cache revalidated)
+996 silly packumentCache corgi:https://registry.npmjs.org/pathe set size:31815 disposed:false
+997 http cache https://registry.npmjs.org/node-gyp-build-optional-packages/-/node-gyp-build-optional-packages-5.2.2.tgz 36ms (cache hit)
+998 http cache https://registry.npmjs.org/node-fetch-native/-/node-fetch-native-1.6.7.tgz 41ms (cache hit)
+999 http fetch GET 200 https://registry.npmjs.org/msgpackr-extract 6456ms (cache revalidated)
+1000 silly packumentCache corgi:https://registry.npmjs.org/msgpackr-extract set size:84283 disposed:false
+1001 http cache https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz 39ms (cache hit)
+1002 http cache https://registry.npmjs.org/msgpackr-extract/-/msgpackr-extract-3.0.3.tgz 24ms (cache hit)
+1003 http fetch GET 200 https://registry.npmjs.org/natural-compare 6484ms (cache revalidated)
+1004 silly packumentCache corgi:https://registry.npmjs.org/natural-compare set size:1171 disposed:false
+1005 http cache https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz 19ms (cache hit)
+1006 http fetch GET 200 https://registry.npmjs.org/mime 6519ms (cache revalidated)
+1007 silly packumentCache corgi:https://registry.npmjs.org/mime set size:48115 disposed:false
+1008 http fetch GET 200 https://registry.npmjs.org/mime-types 6522ms (cache revalidated)
+1009 silly packumentCache corgi:https://registry.npmjs.org/mime-types set size:54950 disposed:false
+1010 http cache https://registry.npmjs.org/mime/-/mime-3.0.0.tgz 20ms (cache hit)
+1011 http cache https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 19ms (cache hit)
+1012 http fetch GET 200 https://registry.npmjs.org/path-is-absolute 6560ms (cache revalidated)
+1013 silly packumentCache corgi:https://registry.npmjs.org/path-is-absolute set size:2777 disposed:false
+1014 http fetch GET 200 https://registry.npmjs.org/mnemonist 6566ms (cache revalidated)
+1015 silly packumentCache corgi:https://registry.npmjs.org/mnemonist set size:88529 disposed:false
+1016 http cache https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz 31ms (cache hit)
+1017 http cache https://registry.npmjs.org/mnemonist/-/mnemonist-0.40.0.tgz 34ms (cache hit)
+1018 http fetch GET 200 https://registry.npmjs.org/p-limit 6622ms (cache revalidated)
+1019 silly packumentCache corgi:https://registry.npmjs.org/p-limit set size:28589 disposed:false
+1020 http cache https://registry.npmjs.org/p-limit/-/p-limit-3.1.0.tgz 16ms (cache hit)
+1021 http fetch GET 200 https://registry.npmjs.org/lodash.isstring 6652ms (cache revalidated)
+1022 silly packumentCache corgi:https://registry.npmjs.org/lodash.isstring set size:5498 disposed:false
+1023 http cache https://registry.npmjs.org/lodash.isstring/-/lodash.isstring-4.0.1.tgz 13ms (cache hit)
+1024 http fetch GET 200 https://registry.npmjs.org/lodash.once 6689ms (cache revalidated)
+1025 silly packumentCache corgi:https://registry.npmjs.org/lodash.once set size:6288 disposed:false
+1026 http fetch GET 200 https://registry.npmjs.org/lru-cache 6692ms (cache revalidated)
+1027 silly packumentCache corgi:https://registry.npmjs.org/lru-cache set size:191630 disposed:false
+1028 http fetch GET 200 https://registry.npmjs.org/minizlib 6702ms (cache revalidated)
+1029 silly packumentCache corgi:https://registry.npmjs.org/minizlib set size:26328 disposed:false
+1030 http cache https://registry.npmjs.org/lodash.once/-/lodash.once-4.1.1.tgz 31ms (cache hit)
+1031 http cache https://registry.npmjs.org/lru-cache/-/lru-cache-11.3.5.tgz 30ms (cache hit)
+1032 http cache https://registry.npmjs.org/minizlib/-/minizlib-2.1.2.tgz 35ms (cache hit)
+1033 http fetch GET 200 https://registry.npmjs.org/lodash.isplainobject 6737ms (cache revalidated)
+1034 silly packumentCache corgi:https://registry.npmjs.org/lodash.isplainobject set size:10767 disposed:false
+1035 http fetch GET 200 https://registry.npmjs.org/mime-db 6742ms (cache revalidated)
+1036 silly packumentCache corgi:https://registry.npmjs.org/mime-db set size:65420 disposed:false
+1037 http fetch GET 200 https://registry.npmjs.org/loupe 6747ms (cache revalidated)
+1038 silly packumentCache corgi:https://registry.npmjs.org/loupe set size:69522 disposed:false
+1039 http cache https://registry.npmjs.org/lodash.isplainobject/-/lodash.isplainobject-4.0.6.tgz 27ms (cache hit)
+1040 http cache https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 25ms (cache hit)
+1041 http cache https://registry.npmjs.org/loupe/-/loupe-3.2.1.tgz 27ms (cache hit)
+1042 http fetch GET 200 https://registry.npmjs.org/luxon 6778ms (cache revalidated)
+1043 silly packumentCache corgi:https://registry.npmjs.org/luxon set size:282933 disposed:false
+1044 http fetch GET 200 https://registry.npmjs.org/magic-string 6784ms (cache revalidated)
+1045 silly packumentCache corgi:https://registry.npmjs.org/magic-string set size:121197 disposed:false
+1046 http fetch GET 200 https://registry.npmjs.org/node-addon-api 6791ms (cache revalidated)
+1047 silly packumentCache corgi:https://registry.npmjs.org/node-addon-api set size:62687 disposed:false
+1048 http fetch GET 200 https://registry.npmjs.org/msgpackr 6814ms (cache revalidated)
+1049 silly packumentCache corgi:https://registry.npmjs.org/msgpackr set size:186648 disposed:false
+1050 http fetch GET 200 https://registry.npmjs.org/lodash.merge 6820ms (cache revalidated)
+1051 silly packumentCache corgi:https://registry.npmjs.org/lodash.merge set size:26165 disposed:false
+1052 http cache https://registry.npmjs.org/node-addon-api/-/node-addon-api-5.1.0.tgz 73ms (cache hit)
+1053 http cache https://registry.npmjs.org/luxon/-/luxon-3.7.2.tgz 83ms (cache hit)
+1054 http cache https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz 81ms (cache hit)
+1055 http fetch GET 200 https://registry.npmjs.org/lodash.isnumber 6890ms (cache revalidated)
+1056 silly packumentCache corgi:https://registry.npmjs.org/lodash.isnumber set size:5498 disposed:false
+1057 http cache https://registry.npmjs.org/msgpackr/-/msgpackr-1.11.10.tgz 82ms (cache hit)
+1058 http fetch GET 200 https://registry.npmjs.org/lodash.includes 6893ms (cache revalidated)
+1059 silly packumentCache corgi:https://registry.npmjs.org/lodash.includes set size:7680 disposed:false
+1060 http fetch GET 200 https://registry.npmjs.org/lodash 6901ms (cache revalidated)
+1061 silly packumentCache corgi:https://registry.npmjs.org/lodash set size:69555 disposed:false
+1062 http cache https://registry.npmjs.org/lodash.merge/-/lodash.merge-4.6.2.tgz 88ms (cache hit)
+1063 http fetch GET 200 https://registry.npmjs.org/jwa 6924ms (cache revalidated)
+1064 silly packumentCache corgi:https://registry.npmjs.org/jwa set size:19285 disposed:false
+1065 http fetch GET 200 https://registry.npmjs.org/lodash.defaults 6928ms (cache revalidated)
+1066 silly packumentCache corgi:https://registry.npmjs.org/lodash.defaults set size:8378 disposed:false
+1067 http cache https://registry.npmjs.org/lodash.isnumber/-/lodash.isnumber-3.0.3.tgz 41ms (cache hit)
+1068 http cache https://registry.npmjs.org/lodash.includes/-/lodash.includes-4.3.0.tgz 39ms (cache hit)
+1069 http cache https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 68ms (cache hit)
+1070 http cache https://registry.npmjs.org/lodash.defaults/-/lodash.defaults-4.2.0.tgz 64ms (cache hit)
+1071 http cache https://registry.npmjs.org/jwa/-/jwa-2.0.1.tgz 68ms (cache hit)
+1072 http fetch GET 200 https://registry.npmjs.org/js-yaml 7123ms (cache revalidated)
+1073 silly packumentCache corgi:https://registry.npmjs.org/js-yaml set size:58533 disposed:false
+1074 http cache https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.1.tgz 17ms (cache hit)
+1075 http fetch GET 200 https://registry.npmjs.org/make-dir 7227ms (cache revalidated)
+1076 silly packumentCache corgi:https://registry.npmjs.org/make-dir set size:16389 disposed:false
+1077 http cache https://registry.npmjs.org/make-dir/-/make-dir-3.1.0.tgz 11ms (cache hit)
+1078 http fetch GET 200 https://registry.npmjs.org/locate-path 7253ms (cache revalidated)
+1079 silly packumentCache corgi:https://registry.npmjs.org/locate-path set size:15540 disposed:false
+1080 http cache https://registry.npmjs.org/locate-path/-/locate-path-6.0.0.tgz 15ms (cache hit)
+1081 http fetch GET 200 https://registry.npmjs.org/lodash.isboolean 7273ms (cache revalidated)
+1082 silly packumentCache corgi:https://registry.npmjs.org/lodash.isboolean set size:5532 disposed:false
+1083 http cache https://registry.npmjs.org/lodash.isboolean/-/lodash.isboolean-3.0.3.tgz 16ms (cache hit)
+1084 http fetch GET 200 https://registry.npmjs.org/levn 7290ms (cache revalidated)
+1085 silly packumentCache corgi:https://registry.npmjs.org/levn set size:8228 disposed:false
+1086 http cache https://registry.npmjs.org/levn/-/levn-0.4.1.tgz 13ms (cache hit)
+1087 http fetch GET 200 https://registry.npmjs.org/light-my-request 7375ms (cache revalidated)
+1088 silly packumentCache corgi:https://registry.npmjs.org/light-my-request set size:115148 disposed:false
+1089 http cache https://registry.npmjs.org/light-my-request/-/light-my-request-6.6.0.tgz 11ms (cache hit)
+1090 http fetch GET 200 https://registry.npmjs.org/keyv 7403ms (cache revalidated)
+1091 silly packumentCache corgi:https://registry.npmjs.org/keyv set size:86076 disposed:false
+1092 http cache https://registry.npmjs.org/keyv/-/keyv-4.5.4.tgz 9ms (cache hit)
+1093 http fetch GET 200 https://registry.npmjs.org/json-stable-stringify-without-jsonify 7422ms (cache revalidated)
+1094 silly packumentCache corgi:https://registry.npmjs.org/json-stable-stringify-without-jsonify set size:722 disposed:false
+1095 http cache https://registry.npmjs.org/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz 10ms (cache hit)
+1096 http fetch GET 200 https://registry.npmjs.org/jws 7546ms (cache revalidated)
+1097 silly packumentCache corgi:https://registry.npmjs.org/jws set size:20153 disposed:false
+1098 http fetch GET 200 https://registry.npmjs.org/jsonwebtoken 7549ms (cache revalidated)
+1099 silly packumentCache corgi:https://registry.npmjs.org/jsonwebtoken set size:67367 disposed:false
+1100 http fetch GET 200 https://registry.npmjs.org/json-schema-resolver 7552ms (cache revalidated)
+1101 silly packumentCache corgi:https://registry.npmjs.org/json-schema-resolver set size:15391 disposed:false
+1102 http fetch GET 200 https://registry.npmjs.org/meilisearch 7560ms (cache revalidated)
+1103 silly packumentCache corgi:https://registry.npmjs.org/meilisearch set size:213301 disposed:false
+1104 http cache https://registry.npmjs.org/jws/-/jws-4.0.1.tgz 25ms (cache hit)
+1105 http cache https://registry.npmjs.org/json-schema-resolver/-/json-schema-resolver-3.0.0.tgz 19ms (cache hit)
+1106 http cache https://registry.npmjs.org/jsonwebtoken/-/jsonwebtoken-9.0.3.tgz 30ms (cache hit)
+1107 http cache https://registry.npmjs.org/meilisearch/-/meilisearch-0.49.0.tgz 26ms (cache hit)
+1108 http fetch GET 200 https://registry.npmjs.org/js-tokens 7649ms (cache revalidated)
+1109 silly packumentCache corgi:https://registry.npmjs.org/js-tokens set size:18314 disposed:false
+1110 http cache https://registry.npmjs.org/js-tokens/-/js-tokens-9.0.1.tgz 8ms (cache hit)
+1111 http fetch GET 200 https://registry.npmjs.org/lodash.isinteger 7721ms (cache revalidated)
+1112 silly packumentCache corgi:https://registry.npmjs.org/lodash.isinteger set size:2574 disposed:false
+1113 http fetch GET 200 https://registry.npmjs.org/inherits 7716ms (cache revalidated)
+1114 silly packumentCache corgi:https://registry.npmjs.org/inherits set size:4424 disposed:false
+1115 http cache https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 9ms (cache hit)
+1116 http cache https://registry.npmjs.org/lodash.isinteger/-/lodash.isinteger-4.0.4.tgz 11ms (cache hit)
+1117 http fetch GET 200 https://registry.npmjs.org/json-schema-ref-resolver 7849ms (cache revalidated)
+1118 silly packumentCache corgi:https://registry.npmjs.org/json-schema-ref-resolver set size:3855 disposed:false
+1119 http cache https://registry.npmjs.org/json-schema-ref-resolver/-/json-schema-ref-resolver-3.0.0.tgz 8ms (cache hit)
+1120 http fetch GET 200 https://registry.npmjs.org/lodash.isarguments 7867ms (cache revalidated)
+1121 silly packumentCache corgi:https://registry.npmjs.org/lodash.isarguments set size:9093 disposed:false
+1122 http cache https://registry.npmjs.org/lodash.isarguments/-/lodash.isarguments-3.1.0.tgz 9ms (cache hit)
+1123 http fetch GET 200 https://registry.npmjs.org/joycon 7887ms (cache revalidated)
+1124 silly packumentCache corgi:https://registry.npmjs.org/joycon set size:41769 disposed:false
+1125 http fetch GET 200 https://registry.npmjs.org/is-fullwidth-code-point 7891ms (cache revalidated)
+1126 silly packumentCache corgi:https://registry.npmjs.org/is-fullwidth-code-point set size:5986 disposed:false
+1127 http cache https://registry.npmjs.org/joycon/-/joycon-3.1.1.tgz 13ms (cache hit)
+1128 http fetch GET 200 https://registry.npmjs.org/isexe 7905ms (cache revalidated)
+1129 silly packumentCache corgi:https://registry.npmjs.org/isexe set size:9025 disposed:false
+1130 http cache https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz 17ms (cache hit)
+1131 http fetch GET 200 https://registry.npmjs.org/is-extglob 7915ms (cache revalidated)
+1132 silly packumentCache corgi:https://registry.npmjs.org/is-extglob set size:2360 disposed:false
+1133 http fetch GET 200 https://registry.npmjs.org/ipaddr.js 7917ms (cache revalidated)
+1134 silly packumentCache corgi:https://registry.npmjs.org/ipaddr.js set size:26342 disposed:false
+1135 http fetch GET 200 https://registry.npmjs.org/json-buffer 7927ms (cache revalidated)
+1136 silly packumentCache corgi:https://registry.npmjs.org/json-buffer set size:8990 disposed:false
+1137 http cache https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz 26ms (cache hit)
+1138 http cache https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz 23ms (cache hit)
+1139 http cache https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-2.3.0.tgz 21ms (cache hit)
+1140 http fetch GET 200 https://registry.npmjs.org/ioredis 7947ms (cache revalidated)
+1141 silly packumentCache corgi:https://registry.npmjs.org/ioredis set size:417535 disposed:false
+1142 http cache https://registry.npmjs.org/json-buffer/-/json-buffer-3.0.1.tgz 35ms (cache hit)
+1143 http fetch GET 200 https://registry.npmjs.org/https-proxy-agent 7965ms (cache revalidated)
+1144 silly packumentCache corgi:https://registry.npmjs.org/https-proxy-agent set size:36591 disposed:false
+1145 http cache https://registry.npmjs.org/ioredis/-/ioredis-5.10.1.tgz 26ms (cache hit)
+1146 http cache https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-5.0.1.tgz 20ms (cache hit)
+1147 http fetch GET 200 https://registry.npmjs.org/import-fresh 8083ms (cache revalidated)
+1148 silly packumentCache corgi:https://registry.npmjs.org/import-fresh set size:11857 disposed:false
+1149 http cache https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz 7ms (cache hit)
+1150 http fetch GET 200 https://registry.npmjs.org/imurmurhash 8396ms (cache revalidated)
+1151 silly packumentCache corgi:https://registry.npmjs.org/imurmurhash set size:2644 disposed:false
+1152 http fetch GET 200 https://registry.npmjs.org/globals 8393ms (cache revalidated)
+1153 silly packumentCache corgi:https://registry.npmjs.org/globals set size:120859 disposed:false
+1154 http fetch GET 200 https://registry.npmjs.org/has-flag 8397ms (cache revalidated)
+1155 silly packumentCache corgi:https://registry.npmjs.org/has-flag set size:6334 disposed:false
+1156 http fetch GET 200 https://registry.npmjs.org/help-me 8399ms (cache revalidated)
+1157 silly packumentCache corgi:https://registry.npmjs.org/help-me set size:15838 disposed:false
+1158 http fetch GET 200 https://registry.npmjs.org/glob-parent 8399ms (cache revalidated)
+1159 silly packumentCache corgi:https://registry.npmjs.org/glob-parent set size:17983 disposed:false
+1160 http fetch GET 200 https://registry.npmjs.org/helmet 8402ms (cache revalidated)
+1161 silly packumentCache corgi:https://registry.npmjs.org/helmet set size:154134 disposed:false
+1162 http fetch GET 200 https://registry.npmjs.org/jiti 8411ms (cache revalidated)
+1163 silly packumentCache corgi:https://registry.npmjs.org/jiti set size:231500 disposed:false
+1164 http cache https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz 35ms (cache hit)
+1165 http cache https://registry.npmjs.org/help-me/-/help-me-5.0.0.tgz 31ms (cache hit)
+1166 http cache https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz 42ms (cache hit)
+1167 http cache https://registry.npmjs.org/globals/-/globals-14.0.0.tgz 45ms (cache hit)
+1168 http cache https://registry.npmjs.org/helmet/-/helmet-7.2.0.tgz 42ms (cache hit)
+1169 http cache https://registry.npmjs.org/glob-parent/-/glob-parent-6.0.2.tgz 45ms (cache hit)
+1170 http cache https://registry.npmjs.org/jiti/-/jiti-2.6.1.tgz 39ms (cache hit)
+1171 http fetch GET 200 https://registry.npmjs.org/inflight 8462ms (cache revalidated)
+1172 silly packumentCache corgi:https://registry.npmjs.org/inflight set size:5484 disposed:false
+1173 http fetch GET 200 https://registry.npmjs.org/ignore 8463ms (cache revalidated)
+1174 silly packumentCache corgi:https://registry.npmjs.org/ignore set size:97057 disposed:false
+1175 http fetch GET 200 https://registry.npmjs.org/giget 8462ms (cache revalidated)
+1176 silly packumentCache corgi:https://registry.npmjs.org/giget set size:44187 disposed:false
+1177 http fetch GET 200 https://registry.npmjs.org/has-unicode 8466ms (cache revalidated)
+1178 silly packumentCache corgi:https://registry.npmjs.org/has-unicode set size:2262 disposed:false
+1179 http fetch GET 200 https://registry.npmjs.org/is-glob 8474ms (cache revalidated)
+1180 silly packumentCache corgi:https://registry.npmjs.org/is-glob set size:11060 disposed:false
+1181 http cache https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz 31ms (cache hit)
+1182 http cache https://registry.npmjs.org/has-unicode/-/has-unicode-2.0.1.tgz 25ms (cache hit)
+1183 http cache https://registry.npmjs.org/ignore/-/ignore-5.3.2.tgz 30ms (cache hit)
+1184 http cache https://registry.npmjs.org/giget/-/giget-2.0.0.tgz 107ms (cache hit)
+1185 http cache https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz 105ms (cache hit)
+1186 http fetch GET 200 https://registry.npmjs.org/fs-minipass 8592ms (cache revalidated)
+1187 silly packumentCache corgi:https://registry.npmjs.org/fs-minipass set size:19625 disposed:false
+1188 http fetch GET 200 https://registry.npmjs.org/flatted 8599ms (cache revalidated)
+1189 silly packumentCache corgi:https://registry.npmjs.org/flatted set size:57858 disposed:false
+1190 http fetch GET 200 https://registry.npmjs.org/flat-cache 8602ms (cache revalidated)
+1191 silly packumentCache corgi:https://registry.npmjs.org/flat-cache set size:50282 disposed:false
+1192 http fetch GET 200 https://registry.npmjs.org/fast-uri 8602ms (cache revalidated)
+1193 silly packumentCache corgi:https://registry.npmjs.org/fast-uri set size:19532 disposed:false
+1194 http fetch GET 200 https://registry.npmjs.org/http-errors 8610ms (cache revalidated)
+1195 silly packumentCache corgi:https://registry.npmjs.org/http-errors set size:27534 disposed:false
+1196 http cache https://registry.npmjs.org/fs-minipass/-/fs-minipass-2.1.0.tgz 21ms (cache hit)
+1197 http cache https://registry.npmjs.org/flatted/-/flatted-3.4.2.tgz 25ms (cache hit)
+1198 http cache https://registry.npmjs.org/flat-cache/-/flat-cache-4.0.1.tgz 23ms (cache hit)
+1199 http cache https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.0.tgz 23ms (cache hit)
+1200 http cache https://registry.npmjs.org/http-errors/-/http-errors-2.0.1.tgz 21ms (cache hit)
+1201 http fetch GET 200 https://registry.npmjs.org/get-tsconfig 8666ms (cache revalidated)
+1202 silly packumentCache corgi:https://registry.npmjs.org/get-tsconfig set size:57240 disposed:false
+1203 http fetch GET 200 https://registry.npmjs.org/get-port 8669ms (cache revalidated)
+1204 silly packumentCache corgi:https://registry.npmjs.org/get-port set size:21931 disposed:false
+1205 http fetch GET 200 https://registry.npmjs.org/fdir 8670ms (cache revalidated)
+1206 silly packumentCache corgi:https://registry.npmjs.org/fdir set size:76905 disposed:false
+1207 http fetch GET 200 https://registry.npmjs.org/gauge 8674ms (cache revalidated)
+1208 silly packumentCache corgi:https://registry.npmjs.org/gauge set size:41409 disposed:false
+1209 http fetch GET 200 https://registry.npmjs.org/find-up 8675ms (cache revalidated)
+1210 silly packumentCache corgi:https://registry.npmjs.org/find-up set size:17489 disposed:false
+1211 http fetch GET 200 https://registry.npmjs.org/fs.realpath 8693ms (cache revalidated)
+1212 silly packumentCache corgi:https://registry.npmjs.org/fs.realpath set size:1060 disposed:false
+1213 http fetch GET 200 https://registry.npmjs.org/find-my-way 8695ms (cache revalidated)
+1214 silly packumentCache corgi:https://registry.npmjs.org/find-my-way set size:150115 disposed:false
+1215 http fetch GET 200 https://registry.npmjs.org/fastq 8706ms (cache revalidated)
+1216 silly packumentCache corgi:https://registry.npmjs.org/fastq set size:32666 disposed:false
+1217 http cache https://registry.npmjs.org/get-port/-/get-port-5.1.1.tgz 42ms (cache hit)
+1218 http cache https://registry.npmjs.org/get-tsconfig/-/get-tsconfig-4.14.0.tgz 46ms (cache hit)
+1219 http cache https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 41ms (cache hit)
+1220 http cache https://registry.npmjs.org/gauge/-/gauge-3.0.2.tgz 41ms (cache hit)
+1221 http cache https://registry.npmjs.org/find-up/-/find-up-5.0.0.tgz 39ms (cache hit)
+1222 http cache https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz 34ms (cache hit)
+1223 http cache https://registry.npmjs.org/find-my-way/-/find-my-way-9.5.0.tgz 31ms (cache hit)
+1224 http cache https://registry.npmjs.org/fastq/-/fastq-1.20.1.tgz 33ms (cache hit)
+1225 http fetch GET 200 https://registry.npmjs.org/file-entry-cache 8744ms (cache revalidated)
+1226 silly packumentCache corgi:https://registry.npmjs.org/file-entry-cache set size:38971 disposed:false
+1227 http fetch GET 200 https://registry.npmjs.org/esutils 8756ms (cache revalidated)
+1228 silly packumentCache corgi:https://registry.npmjs.org/esutils set size:9705 disposed:false
+1229 http cache https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-8.0.0.tgz 17ms (cache hit)
+1230 http fetch GET 200 https://registry.npmjs.org/fastify-plugin 8768ms (cache revalidated)
+1231 silly packumentCache corgi:https://registry.npmjs.org/fastify-plugin set size:62683 disposed:false
+1232 http cache https://registry.npmjs.org/esutils/-/esutils-2.0.3.tgz 16ms (cache hit)
+1233 http cache https://registry.npmjs.org/fastify-plugin/-/fastify-plugin-5.1.0.tgz 15ms (cache hit)
+1234 http fetch GET 200 https://registry.npmjs.org/estraverse 8818ms (cache revalidated)
+1235 silly packumentCache corgi:https://registry.npmjs.org/estraverse set size:26838 disposed:false
+1236 http cache https://registry.npmjs.org/estraverse/-/estraverse-5.3.0.tgz 7ms (cache hit)
+1237 http fetch GET 200 https://registry.npmjs.org/fast-levenshtein 8853ms (cache revalidated)
+1238 silly packumentCache corgi:https://registry.npmjs.org/fast-levenshtein set size:16253 disposed:false
+1239 http fetch GET 200 https://registry.npmjs.org/fast-safe-stringify 8856ms (cache revalidated)
+1240 silly packumentCache corgi:https://registry.npmjs.org/fast-safe-stringify set size:29184 disposed:false
+1241 http fetch GET 200 https://registry.npmjs.org/fast-json-stringify 8859ms (cache revalidated)
+1242 silly packumentCache corgi:https://registry.npmjs.org/fast-json-stringify set size:246680 disposed:false
+1243 http cache https://registry.npmjs.org/fast-safe-stringify/-/fast-safe-stringify-2.1.1.tgz 19ms (cache hit)
+1244 http cache https://registry.npmjs.org/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz 25ms (cache hit)
+1245 http cache https://registry.npmjs.org/fast-json-stringify/-/fast-json-stringify-6.3.0.tgz 18ms (cache hit)
+1246 http fetch GET 200 https://registry.npmjs.org/fast-decode-uri-component 8882ms (cache revalidated)
+1247 silly packumentCache corgi:https://registry.npmjs.org/fast-decode-uri-component set size:2342 disposed:false
+1248 http cache https://registry.npmjs.org/fast-decode-uri-component/-/fast-decode-uri-component-1.0.1.tgz 13ms (cache hit)
+1249 http fetch GET 200 https://registry.npmjs.org/eslint 8933ms (cache revalidated)
+1250 silly packumentCache corgi:https://registry.npmjs.org/eslint set size:1154211 disposed:false
+1251 http fetch GET 200 https://registry.npmjs.org/exsolve 8956ms (cache revalidated)
+1252 silly packumentCache corgi:https://registry.npmjs.org/exsolve set size:18208 disposed:false
+1253 http cache https://registry.npmjs.org/eslint/-/eslint-9.39.4.tgz 52ms (cache hit)
+1254 http cache https://registry.npmjs.org/exsolve/-/exsolve-1.0.8.tgz 52ms (cache hit)
+1255 http fetch GET 200 https://registry.npmjs.org/fast-copy 9012ms (cache revalidated)
+1256 silly packumentCache corgi:https://registry.npmjs.org/fast-copy set size:93925 disposed:false
+1257 http fetch GET 200 https://registry.npmjs.org/fast-json-stable-stringify 9016ms (cache revalidated)
+1258 silly packumentCache corgi:https://registry.npmjs.org/fast-json-stable-stringify set size:3143 disposed:false
+1259 http fetch GET 200 https://registry.npmjs.org/estree-walker 9018ms (cache revalidated)
+1260 silly packumentCache corgi:https://registry.npmjs.org/estree-walker set size:31700 disposed:false
+1261 http fetch GET 200 https://registry.npmjs.org/esbuild 9022ms (cache revalidated)
+1262 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:885757 disposed:false
+1263 http fetch GET 200 https://registry.npmjs.org/expect-type 9041ms (cache revalidated)
+1264 silly packumentCache corgi:https://registry.npmjs.org/expect-type set size:77933 disposed:false
+1265 http fetch GET 200 https://registry.npmjs.org/esrecurse 9045ms (cache revalidated)
+1266 silly packumentCache corgi:https://registry.npmjs.org/esrecurse set size:11688 disposed:false
+1267 http cache https://registry.npmjs.org/fast-copy/-/fast-copy-4.0.3.tgz 47ms (cache hit)
+1268 http cache https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz 43ms (cache hit)
+1269 http cache https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz 47ms (cache hit)
+1270 http cache https://registry.npmjs.org/esbuild/-/esbuild-0.27.7.tgz 29ms (cache hit)
+1271 http cache https://registry.npmjs.org/expect-type/-/expect-type-1.3.0.tgz 32ms (cache hit)
+1272 http fetch GET 200 https://registry.npmjs.org/end-of-stream 9075ms (cache revalidated)
+1273 silly packumentCache corgi:https://registry.npmjs.org/end-of-stream set size:11398 disposed:false
+1274 http cache https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz 35ms (cache hit)
+1275 http cache https://registry.npmjs.org/end-of-stream/-/end-of-stream-1.4.5.tgz 19ms (cache hit)
+1276 http fetch GET 200 https://registry.npmjs.org/emoji-regex 9123ms (cache revalidated)
+1277 silly packumentCache corgi:https://registry.npmjs.org/emoji-regex set size:40047 disposed:false
+1278 http fetch GET 200 https://registry.npmjs.org/escape-string-regexp 9128ms (cache revalidated)
+1279 silly packumentCache corgi:https://registry.npmjs.org/escape-string-regexp set size:9856 disposed:false
+1280 http fetch GET 200 https://registry.npmjs.org/fastify 9138ms (cache revalidated)
+1281 silly packumentCache corgi:https://registry.npmjs.org/fastify set size:739060 disposed:false
+1282 http fetch GET 200 https://registry.npmjs.org/espree 9155ms (cache revalidated)
+1283 silly packumentCache corgi:https://registry.npmjs.org/espree set size:134798 disposed:false
+1284 http fetch GET 200 https://registry.npmjs.org/engine.io 9157ms (cache revalidated)
+1285 silly packumentCache corgi:https://registry.npmjs.org/engine.io set size:169652 disposed:false
+1286 http fetch GET 200 https://registry.npmjs.org/esquery 9162ms (cache revalidated)
+1287 silly packumentCache corgi:https://registry.npmjs.org/esquery set size:23286 disposed:false
+1288 http cache https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz 66ms (cache hit)
+1289 http cache https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz 66ms (cache hit)
+1290 http cache https://registry.npmjs.org/fastify/-/fastify-5.8.5.tgz 58ms (cache hit)
+1291 http fetch GET 200 https://registry.npmjs.org/depd 9208ms (cache revalidated)
+1292 silly packumentCache corgi:https://registry.npmjs.org/depd set size:11536 disposed:false
+1293 http fetch GET 200 https://registry.npmjs.org/eslint-scope 9225ms (cache revalidated)
+1294 silly packumentCache corgi:https://registry.npmjs.org/eslint-scope set size:44245 disposed:false
+1295 http cache https://registry.npmjs.org/engine.io/-/engine.io-6.6.7.tgz 66ms (cache hit)
+1296 http cache https://registry.npmjs.org/espree/-/espree-10.4.0.tgz 73ms (cache hit)
+1297 http fetch GET 200 https://registry.npmjs.org/dotenv 9228ms (cache revalidated)
+1298 silly packumentCache corgi:https://registry.npmjs.org/dotenv set size:109997 disposed:false
+1299 http cache https://registry.npmjs.org/esquery/-/esquery-1.7.0.tgz 70ms (cache hit)
+1300 http cache https://registry.npmjs.org/depd/-/depd-2.0.0.tgz 45ms (cache hit)
+1301 http fetch GET 200 https://registry.npmjs.org/escape-html 9262ms (cache revalidated)
+1302 silly packumentCache corgi:https://registry.npmjs.org/escape-html set size:2563 disposed:false
+1303 http cache https://registry.npmjs.org/eslint-scope/-/eslint-scope-8.4.0.tgz 39ms (cache hit)
+1304 http cache https://registry.npmjs.org/dotenv/-/dotenv-16.6.1.tgz 37ms (cache hit)
+1305 http fetch GET 200 https://registry.npmjs.org/engine.io-parser 9272ms (cache revalidated)
+1306 silly packumentCache corgi:https://registry.npmjs.org/engine.io-parser set size:53705 disposed:false
+1307 http fetch GET 200 https://registry.npmjs.org/es-module-lexer 9279ms (cache revalidated)
+1308 silly packumentCache corgi:https://registry.npmjs.org/es-module-lexer set size:104532 disposed:false
+1309 http fetch GET 200 https://registry.npmjs.org/ecdsa-sig-formatter 9282ms (cache revalidated)
+1310 silly packumentCache corgi:https://registry.npmjs.org/ecdsa-sig-formatter set size:9312 disposed:false
+1311 http fetch GET 200 https://registry.npmjs.org/empathic 9306ms (cache revalidated)
+1312 silly packumentCache corgi:https://registry.npmjs.org/empathic set size:5471 disposed:false
+1313 http cache https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz 51ms (cache hit)
+1314 http fetch GET 200 https://registry.npmjs.org/debug 9311ms (cache revalidated)
+1315 silly packumentCache corgi:https://registry.npmjs.org/debug set size:75577 disposed:false
+1316 http cache https://registry.npmjs.org/engine.io-parser/-/engine.io-parser-5.2.3.tgz 50ms (cache hit)
+1317 http cache https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz 47ms (cache hit)
+1318 http cache https://registry.npmjs.org/ecdsa-sig-formatter/-/ecdsa-sig-formatter-1.0.11.tgz 46ms (cache hit)
+1319 http cache https://registry.npmjs.org/empathic/-/empathic-2.0.0.tgz 37ms (cache hit)
+1320 http fetch GET 200 https://registry.npmjs.org/cross-spawn 9343ms (cache revalidated)
+1321 silly packumentCache corgi:https://registry.npmjs.org/cross-spawn set size:44626 disposed:false
+1322 http fetch GET 200 https://registry.npmjs.org/fast-querystring 9356ms (cache revalidated)
+1323 silly packumentCache corgi:https://registry.npmjs.org/fast-querystring set size:34850 disposed:false
+1324 http cache https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 40ms (cache hit)
+1325 http cache https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz 35ms (cache hit)
+1326 http cache https://registry.npmjs.org/fast-querystring/-/fast-querystring-1.1.2.tgz 34ms (cache hit)
+1327 http fetch GET 200 https://registry.npmjs.org/fast-deep-equal 9393ms (cache revalidated)
+1328 silly packumentCache corgi:https://registry.npmjs.org/fast-deep-equal set size:19619 disposed:false
+1329 http fetch GET 200 https://registry.npmjs.org/effect 9394ms (cache revalidated)
+1330 silly packumentCache corgi:https://registry.npmjs.org/effect set size:341733 disposed:false
+1331 http fetch GET 200 https://registry.npmjs.org/dequal 9405ms (cache revalidated)
+1332 silly packumentCache corgi:https://registry.npmjs.org/dequal set size:10674 disposed:false
+1333 http fetch GET 200 https://registry.npmjs.org/fast-check 9426ms (cache revalidated)
+1334 silly packumentCache corgi:https://registry.npmjs.org/fast-check set size:370913 disposed:false
+1335 http fetch GET 200 https://registry.npmjs.org/destr 9431ms (cache revalidated)
+1336 silly packumentCache corgi:https://registry.npmjs.org/destr set size:34571 disposed:false
+1337 http fetch GET 200 https://registry.npmjs.org/denque 9437ms (cache revalidated)
+1338 silly packumentCache corgi:https://registry.npmjs.org/denque set size:25721 disposed:false
+1339 http fetch GET 200 https://registry.npmjs.org/delegates 9448ms (cache revalidated)
+1340 silly packumentCache corgi:https://registry.npmjs.org/delegates set size:2687 disposed:false
+1341 http cache https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz 67ms (cache hit)
+1342 http fetch GET 200 https://registry.npmjs.org/cors 9634ms (cache revalidated)
+1343 silly packumentCache corgi:https://registry.npmjs.org/cors set size:23086 disposed:false
+1344 http cache https://registry.npmjs.org/effect/-/effect-3.21.0.tgz 252ms (cache hit)
+1345 http fetch GET 200 https://registry.npmjs.org/content-disposition 9647ms (cache revalidated)
+1346 silly packumentCache corgi:https://registry.npmjs.org/content-disposition set size:12398 disposed:false
+1347 http cache https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 252ms (cache hit)
+1348 http fetch GET 200 https://registry.npmjs.org/defu 9664ms (cache revalidated)
+1349 silly packumentCache corgi:https://registry.npmjs.org/defu set size:48151 disposed:false
+1350 http fetch GET 200 https://registry.npmjs.org/detect-libc 9734ms (cache revalidated)
+1351 silly packumentCache corgi:https://registry.npmjs.org/detect-libc set size:17663 disposed:false
+1352 http fetch GET 200 https://registry.npmjs.org/deep-is 9739ms (cache revalidated)
+1353 silly packumentCache corgi:https://registry.npmjs.org/deep-is set size:3887 disposed:false
+1354 http fetch GET 200 https://registry.npmjs.org/color-name 9738ms (cache revalidated)
+1355 silly packumentCache corgi:https://registry.npmjs.org/color-name set size:7908 disposed:false
+1356 http fetch GET 200 https://registry.npmjs.org/dateformat 9744ms (cache revalidated)
+1357 silly packumentCache corgi:https://registry.npmjs.org/dateformat set size:39534 disposed:false
+1358 http fetch GET 200 https://registry.npmjs.org/deep-eql 9747ms (cache revalidated)
+1359 silly packumentCache corgi:https://registry.npmjs.org/deep-eql set size:30364 disposed:false
+1360 http fetch GET 200 https://registry.npmjs.org/console-control-strings 9747ms (cache revalidated)
+1361 silly packumentCache corgi:https://registry.npmjs.org/console-control-strings set size:1314 disposed:false
+1362 http fetch GET 200 https://registry.npmjs.org/cron-parser 9750ms (cache revalidated)
+1363 silly packumentCache corgi:https://registry.npmjs.org/cron-parser set size:112564 disposed:false
+1364 http cache https://registry.npmjs.org/fast-check/-/fast-check-3.23.2.tgz 339ms (cache hit)
+1365 http cache https://registry.npmjs.org/destr/-/destr-2.0.5.tgz 343ms (cache hit)
+1366 http cache https://registry.npmjs.org/denque/-/denque-2.1.0.tgz 342ms (cache hit)
+1367 http fetch GET 200 https://registry.npmjs.org/consola 9778ms (cache revalidated)
+1368 silly packumentCache corgi:https://registry.npmjs.org/consola set size:168330 disposed:false
+1369 http fetch GET 200 https://registry.npmjs.org/confbox 9786ms (cache revalidated)
+1370 silly packumentCache corgi:https://registry.npmjs.org/confbox set size:14159 disposed:false
+1371 http fetch GET 200 https://registry.npmjs.org/callsites 9784ms (cache revalidated)
+1372 silly packumentCache corgi:https://registry.npmjs.org/callsites set size:8680 disposed:false
+1373 http fetch GET 200 https://registry.npmjs.org/concat-map 9790ms (cache revalidated)
+1374 silly packumentCache corgi:https://registry.npmjs.org/concat-map set size:3041 disposed:false
+1375 http fetch GET 200 https://registry.npmjs.org/cluster-key-slot 9787ms (cache revalidated)
+1376 silly packumentCache corgi:https://registry.npmjs.org/cluster-key-slot set size:19395 disposed:false
+1377 http fetch GET 200 https://registry.npmjs.org/color-support 9792ms (cache revalidated)
+1378 silly packumentCache corgi:https://registry.npmjs.org/color-support set size:2867 disposed:false
+1379 http fetch GET 200 https://registry.npmjs.org/colorette 9793ms (cache revalidated)
+1380 silly packumentCache corgi:https://registry.npmjs.org/colorette set size:39989 disposed:false
+1381 http cache https://registry.npmjs.org/delegates/-/delegates-1.0.0.tgz 353ms (cache hit)
+1382 http cache https://registry.npmjs.org/cors/-/cors-2.8.6.tgz 176ms (cache hit)
+1383 http cache https://registry.npmjs.org/content-disposition/-/content-disposition-1.1.0.tgz 165ms (cache hit)
+1384 http fetch GET 200 https://registry.npmjs.org/buffer-equal-constant-time 9819ms (cache revalidated)
+1385 silly packumentCache corgi:https://registry.npmjs.org/buffer-equal-constant-time set size:1241 disposed:false
+1386 http cache https://registry.npmjs.org/defu/-/defu-6.1.7.tgz 167ms (cache hit)
+1387 http cache https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 101ms (cache hit)
+1388 http cache https://registry.npmjs.org/deep-is/-/deep-is-0.1.4.tgz 98ms (cache hit)
+1389 http cache https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz 97ms (cache hit)
+1390 http cache https://registry.npmjs.org/dateformat/-/dateformat-4.6.3.tgz 95ms (cache hit)
+1391 http cache https://registry.npmjs.org/deep-eql/-/deep-eql-5.0.2.tgz 93ms (cache hit)
+1392 http cache https://registry.npmjs.org/console-control-strings/-/console-control-strings-1.1.0.tgz 92ms (cache hit)
+1393 http cache https://registry.npmjs.org/cron-parser/-/cron-parser-4.9.0.tgz 89ms (cache hit)
+1394 http cache https://registry.npmjs.org/consola/-/consola-3.4.2.tgz 84ms (cache hit)
+1395 http cache https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz 79ms (cache hit)
+1396 http cache https://registry.npmjs.org/confbox/-/confbox-0.2.4.tgz 83ms (cache hit)
+1397 http cache https://registry.npmjs.org/cluster-key-slot/-/cluster-key-slot-1.1.2.tgz 79ms (cache hit)
+1398 http cache https://registry.npmjs.org/concat-map/-/concat-map-0.0.1.tgz 81ms (cache hit)
+1399 http cache https://registry.npmjs.org/color-support/-/color-support-1.1.3.tgz 79ms (cache hit)
+1400 http cache https://registry.npmjs.org/colorette/-/colorette-2.0.20.tgz 78ms (cache hit)
+1401 http fetch GET 200 https://registry.npmjs.org/chai 9904ms (cache revalidated)
+1402 silly packumentCache corgi:https://registry.npmjs.org/chai set size:93146 disposed:false
+1403 http cache https://registry.npmjs.org/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz 86ms (cache hit)
+1404 http fetch GET 200 https://registry.npmjs.org/chownr 9921ms (cache revalidated)
+1405 silly packumentCache corgi:https://registry.npmjs.org/chownr set size:11768 disposed:false
+1406 http fetch GET 200 https://registry.npmjs.org/cac 9927ms (cache revalidated)
+1407 silly packumentCache corgi:https://registry.npmjs.org/cac set size:179956 disposed:false
+1408 http fetch GET 200 https://registry.npmjs.org/deepmerge-ts 9945ms (cache revalidated)
+1409 silly packumentCache corgi:https://registry.npmjs.org/deepmerge-ts set size:172075 disposed:false
+1410 http fetch GET 200 https://registry.npmjs.org/check-error 9940ms (cache revalidated)
+1411 silly packumentCache corgi:https://registry.npmjs.org/check-error set size:8030 disposed:false
+1412 http fetch GET 200 https://registry.npmjs.org/chokidar 9944ms (cache revalidated)
+1413 silly packumentCache corgi:https://registry.npmjs.org/chokidar set size:119454 disposed:false
+1414 http fetch GET 200 https://registry.npmjs.org/bull 9949ms (cache revalidated)
+1415 silly packumentCache corgi:https://registry.npmjs.org/bull set size:308144 disposed:false
+1416 http fetch GET 200 https://registry.npmjs.org/argparse 9953ms (cache revalidated)
+1417 silly packumentCache corgi:https://registry.npmjs.org/argparse set size:19850 disposed:false
+1418 http fetch GET 200 https://registry.npmjs.org/ajv-formats 9965ms (cache revalidated)
+1419 silly packumentCache corgi:https://registry.npmjs.org/ajv-formats set size:63554 disposed:false
+1420 http fetch GET 200 https://registry.npmjs.org/accepts 9970ms (cache revalidated)
+1421 silly packumentCache corgi:https://registry.npmjs.org/accepts set size:26951 disposed:false
+1422 http cache https://registry.npmjs.org/chai/-/chai-5.3.3.tgz 86ms (cache hit)
+1423 http fetch GET 200 https://registry.npmjs.org/agent-base 9989ms (cache revalidated)
+1424 silly packumentCache corgi:https://registry.npmjs.org/agent-base set size:33137 disposed:false
+1425 http cache https://registry.npmjs.org/chownr/-/chownr-2.0.0.tgz 81ms (cache hit)
+1426 http cache https://registry.npmjs.org/cac/-/cac-6.7.14.tgz 81ms (cache hit)
+1427 http cache https://registry.npmjs.org/deepmerge-ts/-/deepmerge-ts-7.1.5.tgz 76ms (cache hit)
+1428 http cache https://registry.npmjs.org/chokidar/-/chokidar-4.0.3.tgz 71ms (cache hit)
+1429 http cache https://registry.npmjs.org/check-error/-/check-error-2.1.3.tgz 76ms (cache hit)
+1430 http cache https://registry.npmjs.org/bull/-/bull-4.16.5.tgz 77ms (cache hit)
+1431 http cache https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz 77ms (cache hit)
+1432 http cache https://registry.npmjs.org/ajv-formats/-/ajv-formats-3.0.1.tgz 77ms (cache hit)
+1433 http fetch GET 200 https://registry.npmjs.org/c12 10054ms (cache revalidated)
+1434 silly packumentCache corgi:https://registry.npmjs.org/c12 set size:90073 disposed:false
+1435 http cache https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 79ms (cache hit)
+1436 http fetch GET 200 https://registry.npmjs.org/avvio 10056ms (cache revalidated)
+1437 silly packumentCache corgi:https://registry.npmjs.org/avvio set size:103773 disposed:false
+1438 http fetch GET 200 https://registry.npmjs.org/are-we-there-yet 10057ms (cache revalidated)
+1439 silly packumentCache corgi:https://registry.npmjs.org/are-we-there-yet set size:21755 disposed:false
+1440 http fetch GET 200 https://registry.npmjs.org/base64id 10066ms (cache revalidated)
+1441 silly packumentCache corgi:https://registry.npmjs.org/base64id set size:2552 disposed:false
+1442 http cache https://registry.npmjs.org/agent-base/-/agent-base-6.0.2.tgz 77ms (cache hit)
+1443 http fetch GET 200 https://registry.npmjs.org/ansi-styles 10085ms (cache revalidated)
+1444 silly packumentCache corgi:https://registry.npmjs.org/ansi-styles set size:29858 disposed:false
+1445 http cache https://registry.npmjs.org/c12/-/c12-3.1.0.tgz 52ms (cache hit)
+1446 http cache https://registry.npmjs.org/avvio/-/avvio-9.2.0.tgz 51ms (cache hit)
+1447 http cache https://registry.npmjs.org/are-we-there-yet/-/are-we-there-yet-2.0.0.tgz 49ms (cache hit)
+1448 http cache https://registry.npmjs.org/base64id/-/base64id-2.0.0.tgz 48ms (cache hit)
+1449 http fetch GET 200 https://registry.npmjs.org/color-convert 10132ms (cache revalidated)
+1450 silly packumentCache corgi:https://registry.npmjs.org/color-convert set size:26557 disposed:false
+1451 http cache https://registry.npmjs.org/ansi-styles/-/ansi-styles-4.3.0.tgz 45ms (cache hit)
+1452 http cache https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz 35ms (cache hit)
+1453 http fetch GET 200 https://registry.npmjs.org/assertion-error 10174ms (cache revalidated)
+1454 silly packumentCache corgi:https://registry.npmjs.org/assertion-error set size:4930 disposed:false
+1455 http fetch GET 200 https://registry.npmjs.org/acorn 10175ms (cache revalidated)
+1456 silly packumentCache corgi:https://registry.npmjs.org/acorn set size:138138 disposed:false
+1457 http fetch GET 200 https://registry.npmjs.org/ansi-regex 10181ms (cache revalidated)
+1458 silly packumentCache corgi:https://registry.npmjs.org/ansi-regex set size:19268 disposed:false
+1459 http fetch GET 200 https://registry.npmjs.org/acorn-jsx 10201ms (cache revalidated)
+1460 silly packumentCache corgi:https://registry.npmjs.org/acorn-jsx set size:29314 disposed:false
+1461 http cache https://registry.npmjs.org/acorn/-/acorn-8.16.0.tgz 38ms (cache hit)
+1462 http cache https://registry.npmjs.org/assertion-error/-/assertion-error-2.0.1.tgz 44ms (cache hit)
+1463 http cache https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz 37ms (cache hit)
+1464 http cache https://registry.npmjs.org/acorn-jsx/-/acorn-jsx-5.3.2.tgz 35ms (cache hit)
+1465 http fetch GET 200 https://registry.npmjs.org/abstract-logging 10294ms (cache revalidated)
+1466 silly packumentCache corgi:https://registry.npmjs.org/abstract-logging set size:3481 disposed:false
+1467 http cache https://registry.npmjs.org/abstract-logging/-/abstract-logging-2.0.1.tgz 16ms (cache hit)
+1468 http fetch GET 200 https://registry.npmjs.org/chalk 10326ms (cache revalidated)
+1469 silly packumentCache corgi:https://registry.npmjs.org/chalk set size:47870 disposed:false
+1470 http cache https://registry.npmjs.org/chalk/-/chalk-4.1.2.tgz 18ms (cache hit)
+1471 http fetch GET 200 https://registry.npmjs.org/abbrev 10345ms (cache revalidated)
+1472 silly packumentCache corgi:https://registry.npmjs.org/abbrev set size:7942 disposed:false
+1473 http cache https://registry.npmjs.org/abbrev/-/abbrev-1.1.1.tgz 14ms (cache hit)
+1474 http fetch GET 200 https://registry.npmjs.org/@mapbox%2fnode-pre-gyp 10409ms (cache revalidated)
+1475 silly packumentCache corgi:https://registry.npmjs.org/@mapbox%2fnode-pre-gyp set size:47144 disposed:false
+1476 http fetch GET 200 https://registry.npmjs.org/atomic-sleep 10461ms (cache revalidated)
+1477 silly packumentCache corgi:https://registry.npmjs.org/atomic-sleep set size:1636 disposed:false
+1478 http cache https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz 13ms (cache hit)
+1479 http fetch GET 200 https://registry.npmjs.org/bcrypt 10496ms (cache revalidated)
+1480 silly packumentCache corgi:https://registry.npmjs.org/bcrypt set size:52606 disposed:false
+1481 http cache https://registry.npmjs.org/bcrypt/-/bcrypt-5.1.1.tgz 14ms (cache hit)
+1482 http fetch GET 200 https://registry.npmjs.org/@types/cors/-/cors-2.8.19.tgz 9842ms (cache revalidated)
+1483 http fetch GET 200 https://registry.npmjs.org/@vitest%2fsnapshot 10584ms (cache revalidated)
+1484 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fsnapshot set size:153205 disposed:false
+1485 http fetch GET 200 https://registry.npmjs.org/@vitest%2fpretty-format 10592ms (cache revalidated)
+1486 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fpretty-format set size:92778 disposed:false
+1487 http fetch GET 200 https://registry.npmjs.org/@types%2fws 10595ms (cache revalidated)
+1488 silly packumentCache corgi:https://registry.npmjs.org/@types%2fws set size:74405 disposed:false
+1489 http fetch GET 200 https://registry.npmjs.org/aproba 10602ms (cache revalidated)
+1490 silly packumentCache corgi:https://registry.npmjs.org/aproba set size:7105 disposed:false
+1491 http cache https://registry.npmjs.org/aproba/-/aproba-2.1.0.tgz 19ms (cache hit)
+1492 http fetch GET 200 https://registry.npmjs.org/@types%2fjson-schema 10623ms (cache revalidated)
+1493 silly packumentCache corgi:https://registry.npmjs.org/@types%2fjson-schema set size:21817 disposed:false
+1494 http fetch GET 200 https://registry.npmjs.org/@types%2fms 10634ms (cache revalidated)
+1495 silly packumentCache corgi:https://registry.npmjs.org/@types%2fms set size:9985 disposed:false
+1496 http fetch GET 200 https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz 10037ms (cache revalidated)
+1497 http fetch GET 200 https://registry.npmjs.org/@vitest/expect/-/expect-3.2.4.tgz 10040ms (cache revalidated)
+1498 http fetch GET 200 https://registry.npmjs.org/@types/chai/-/chai-5.2.3.tgz 10123ms (cache revalidated)
+1499 http fetch GET 200 https://registry.npmjs.org/@vitest/runner/-/runner-3.2.4.tgz 10137ms (cache revalidated)
+1500 http fetch GET 200 https://registry.npmjs.org/@prisma/engines/-/engines-6.19.3.tgz 10089ms (cache revalidated)
+1501 http fetch GET 200 https://registry.npmjs.org/@types/bcrypt/-/bcrypt-5.0.2.tgz 10257ms (cache revalidated)
+1502 http fetch GET 200 https://registry.npmjs.org/@prisma/config/-/config-6.19.3.tgz 10246ms (cache revalidated)
+1503 http fetch GET 200 https://registry.npmjs.org/@humanwhocodes/retry/-/retry-0.4.3.tgz 10162ms (cache revalidated)
+1504 http fetch GET 200 https://registry.npmjs.org/@vitest/mocker/-/mocker-3.2.4.tgz 10351ms (cache revalidated)
+1505 http fetch GET 200 https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.60.2.tgz 10365ms (cache revalidated)
+1506 http fetch GET 200 https://registry.npmjs.org/@vitest%2fspy 11078ms (cache revalidated)
+1507 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fspy set size:149881 disposed:false
+1508 http fetch GET 200 https://registry.npmjs.org/@vitest%2futils 11110ms (cache revalidated)
+1509 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2futils set size:184053 disposed:false
+1510 http fetch GET 200 https://registry.npmjs.org/@prisma/engines-version/-/engines-version-7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7.tgz 10366ms (cache revalidated)
+1511 http fetch GET 200 https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz 10405ms (cache revalidated)
+1512 http fetch GET 200 https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.60.2.tgz 10534ms (cache revalidated)
+1513 http fetch GET 200 https://registry.npmjs.org/@types%2fdeep-eql 11238ms (cache revalidated)
+1514 silly packumentCache corgi:https://registry.npmjs.org/@types%2fdeep-eql set size:2965 disposed:false
+1515 http fetch GET 200 https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz 10356ms (cache revalidated)
+1516 http fetch GET 200 https://registry.npmjs.org/@prisma/get-platform/-/get-platform-6.19.3.tgz 10361ms (cache revalidated)
+1517 http fetch GET 200 https://registry.npmjs.org/@humanfs/node/-/node-0.16.8.tgz 10395ms (cache revalidated)
+1518 http fetch GET 200 https://registry.npmjs.org/@humanfs/core/-/core-0.19.2.tgz 10405ms (cache revalidated)
+1519 http fetch GET 200 https://registry.npmjs.org/@standard-schema%2fspec 11324ms (cache revalidated)
+1520 silly packumentCache corgi:https://registry.npmjs.org/@standard-schema%2fspec set size:6141 disposed:false
+1521 http fetch GET 200 https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 10424ms (cache revalidated)
+1522 http fetch GET 200 https://registry.npmjs.org/@ioredis/commands/-/commands-1.5.1.tgz 10444ms (cache revalidated)
+1523 http fetch GET 200 https://registry.npmjs.org/@msgpackr-extract/msgpackr-extract-win32-x64/-/msgpackr-extract-win32-x64-3.0.3.tgz 10612ms (cache revalidated)
+1524 http fetch GET 200 https://registry.npmjs.org/@fastify/forwarded/-/forwarded-3.0.1.tgz 10502ms (cache revalidated)
+1525 http fetch GET 200 https://registry.npmjs.org/@lukeed/ms/-/ms-2.0.2.tgz 10631ms (cache revalidated)
+1526 http fetch GET 200 https://registry.npmjs.org/@humanwhocodes/module-importer/-/module-importer-1.0.1.tgz 10544ms (cache revalidated)
+1527 http fetch GET 200 https://registry.npmjs.org/@socket.io/component-emitter/-/component-emitter-3.1.2.tgz 10797ms (cache revalidated)
+1528 http fetch GET 200 https://registry.npmjs.org/@fastify/proxy-addr/-/proxy-addr-5.1.0.tgz 10575ms (cache revalidated)
+1529 http fetch GET 200 https://registry.npmjs.org/@fastify/cors/-/cors-10.1.0.tgz 10646ms (cache revalidated)
+1530 http fetch GET 200 https://registry.npmjs.org/@eslint/plugin-kit/-/plugin-kit-0.4.1.tgz 10664ms (cache revalidated)
+1531 http fetch GET 200 https://registry.npmjs.org/@eslint/object-schema/-/object-schema-2.1.7.tgz 10663ms (cache revalidated)
+1532 http fetch GET 200 https://registry.npmjs.org/@fastify/static/-/static-9.1.3.tgz 10717ms (cache revalidated)
+1533 http fetch GET 200 https://registry.npmjs.org/@fastify/fast-json-stringify-compiler/-/fast-json-stringify-compiler-5.0.3.tgz 10716ms (cache revalidated)
+1534 http fetch GET 200 https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-3.3.5.tgz 10715ms (cache revalidated)
+1535 http fetch GET 200 https://registry.npmjs.org/@eslint-community/regexpp/-/regexpp-4.12.2.tgz 10763ms (cache revalidated)
+1536 http fetch GET 200 https://registry.npmjs.org/@eslint/config-array/-/config-array-0.21.2.tgz 10759ms (cache revalidated)
+1537 http fetch GET 200 https://registry.npmjs.org/@fastify/error/-/error-4.2.0.tgz 10784ms (cache revalidated)
+1538 http fetch GET 200 https://registry.npmjs.org/@eslint/js/-/js-9.39.4.tgz 10947ms (cache revalidated)
+1539 http fetch GET 200 https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.27.7.tgz 10956ms (cache revalidated)
+1540 http fetch GET 200 https://registry.npmjs.org/@fastify/send/-/send-4.1.0.tgz 10989ms (cache revalidated)
+1541 http fetch GET 200 https://registry.npmjs.org/@fastify/merge-json-schemas/-/merge-json-schemas-0.2.1.tgz 10986ms (cache revalidated)
+1542 http fetch GET 200 https://registry.npmjs.org/@eslint-community/eslint-utils/-/eslint-utils-4.9.1.tgz 10973ms (cache revalidated)
+1543 http fetch GET 200 https://registry.npmjs.org/@eslint/config-helpers/-/config-helpers-0.4.2.tgz 10977ms (cache revalidated)
+1544 http fetch GET 200 https://registry.npmjs.org/@eslint/core/-/core-0.17.0.tgz 10998ms (cache revalidated)
+1545 http fetch GET 200 https://registry.npmjs.org/@fastify/ajv-compiler/-/ajv-compiler-4.0.5.tgz 11012ms (cache revalidated)
+1546 http fetch GET 200 https://registry.npmjs.org/@fastify/accept-negotiator/-/accept-negotiator-2.0.1.tgz 11013ms (cache revalidated)
+1547 http fetch GET 200 https://registry.npmjs.org/@mapbox/node-pre-gyp/-/node-pre-gyp-1.0.11.tgz 1520ms (cache revalidated)
+1548 http fetch GET 200 https://registry.npmjs.org/@prisma/debug/-/debug-6.19.3.tgz 10868ms (cache revalidated)
+1549 http fetch GET 200 https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.2.4.tgz 1389ms (cache revalidated)
+1550 http fetch GET 200 https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.2.4.tgz 1397ms (cache revalidated)
+1551 http fetch GET 200 https://registry.npmjs.org/@types/json-schema/-/json-schema-7.0.15.tgz 1376ms (cache revalidated)
+1552 http fetch GET 200 https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-6.19.3.tgz 10777ms (cache revalidated)
+1553 http fetch GET 200 https://registry.npmjs.org/@fastify/helmet/-/helmet-12.0.1.tgz 11141ms (cache revalidated)
+1554 http fetch GET 200 https://registry.npmjs.org/@types/ws/-/ws-8.18.1.tgz 1681ms (cache revalidated)
+1555 http fetch GET 200 https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz 995ms (cache revalidated)
+1556 http fetch GET 200 https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz 1714ms (cache revalidated)
+1557 http fetch GET 200 https://registry.npmjs.org/@vitest/spy/-/spy-3.2.4.tgz 1288ms (cache revalidated)
+1558 http fetch GET 200 https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz 1393ms (cache revalidated)
+1559 http fetch GET 200 https://registry.npmjs.org/@vitest/utils/-/utils-3.2.4.tgz 1532ms (cache revalidated)
+1560 http fetch GET 200 https://registry.npmjs.org/prisma/-/prisma-6.19.3.tgz 89554ms (cache miss)
+1561 http fetch GET 200 https://registry.npmjs.org/@prisma/client/-/client-6.19.3.tgz 111091ms (cache miss)
+1562 silly ADD node_modules/zod
+1563 silly ADD node_modules/yocto-queue
+1564 silly ADD node_modules/yaml
+1565 silly ADD node_modules/yallist
+1566 silly ADD node_modules/xtend
+1567 silly ADD node_modules/ws
+1568 silly ADD node_modules/wrappy
+1569 silly ADD node_modules/word-wrap
+1570 silly ADD node_modules/wide-align
+1571 silly ADD node_modules/why-is-node-running
+1572 silly ADD node_modules/which
+1573 silly ADD node_modules/whatwg-url
+1574 silly ADD node_modules/webidl-conversions
+1575 silly ADD node_modules/vitest
+1576 silly ADD node_modules/vitest/node_modules/tinyexec
+1577 silly ADD node_modules/vite-node
+1578 silly ADD node_modules/vite
+1579 silly ADD node_modules/vary
+1580 silly ADD node_modules/uuid
+1581 silly ADD node_modules/util-deprecate
+1582 silly ADD node_modules/uri-js
+1583 silly ADD node_modules/undici-types
+1584 silly ADD node_modules/typescript
+1585 silly ADD node_modules/type-check
+1586 silly ADD node_modules/tsx
+1587 silly ADD node_modules/tr46
+1588 silly ADD node_modules/toidentifier
+1589 silly ADD node_modules/toad-cache
+1590 silly ADD node_modules/tinyspy
+1591 silly ADD node_modules/tinyrainbow
+1592 silly ADD node_modules/tinypool
+1593 silly ADD node_modules/tinyglobby
+1594 silly ADD node_modules/tinyexec
+1595 silly ADD node_modules/tinybench
+1596 silly ADD node_modules/thread-stream
+1597 silly ADD node_modules/tar
+1598 silly ADD node_modules/tar/node_modules/minipass
+1599 silly ADD node_modules/supports-color
+1600 silly ADD node_modules/strip-literal
+1601 silly ADD node_modules/strip-json-comments
+1602 silly ADD node_modules/strip-ansi
+1603 silly ADD node_modules/string-width
+1604 silly ADD node_modules/string_decoder
+1605 silly ADD node_modules/std-env
+1606 silly ADD node_modules/statuses
+1607 silly ADD node_modules/standard-as-callback
+1608 silly ADD node_modules/stackback
+1609 silly ADD node_modules/split2
+1610 silly ADD node_modules/source-map-js
+1611 silly ADD node_modules/sonic-boom
+1612 silly ADD node_modules/socket.io-parser
+1613 silly ADD node_modules/socket.io-adapter
+1614 silly ADD node_modules/socket.io
+1615 silly ADD node_modules/signal-exit
+1616 silly ADD node_modules/siginfo
+1617 silly ADD node_modules/shebang-regex
+1618 silly ADD node_modules/shebang-command
+1619 silly ADD node_modules/setprototypeof
+1620 silly ADD node_modules/set-cookie-parser
+1621 silly ADD node_modules/set-blocking
+1622 silly ADD node_modules/semver
+1623 silly ADD node_modules/secure-json-parse
+1624 silly ADD node_modules/safe-stable-stringify
+1625 silly ADD node_modules/safe-regex2
+1626 silly ADD node_modules/safe-buffer
+1627 silly ADD node_modules/rollup
+1628 silly ADD node_modules/rimraf
+1629 silly ADD node_modules/rimraf/node_modules/glob
+1630 silly ADD node_modules/rfdc
+1631 silly ADD node_modules/reusify
+1632 silly ADD node_modules/ret
+1633 silly ADD node_modules/resolve-pkg-maps
+1634 silly ADD node_modules/resolve-from
+1635 silly ADD node_modules/require-from-string
+1636 silly ADD node_modules/redis-parser
+1637 silly ADD node_modules/redis-errors
+1638 silly ADD node_modules/real-require
+1639 silly ADD node_modules/readdirp
+1640 silly ADD node_modules/readable-stream
+1641 silly ADD node_modules/rc9
+1642 silly ADD node_modules/quick-format-unescaped
+1643 silly ADD node_modules/pure-rand
+1644 silly ADD node_modules/punycode
+1645 silly ADD node_modules/pump
+1646 silly ADD node_modules/process-warning
+1647 silly ADD node_modules/prisma
+1648 silly ADD node_modules/prelude-ls
+1649 silly ADD node_modules/postgres-interval
+1650 silly ADD node_modules/postgres-date
+1651 silly ADD node_modules/postgres-bytea
+1652 silly ADD node_modules/postgres-array
+1653 silly ADD node_modules/postcss
+1654 silly ADD node_modules/pkg-types
+1655 silly ADD node_modules/pino-std-serializers
+1656 silly ADD node_modules/pino-pretty
+1657 silly ADD node_modules/pino-pretty/node_modules/strip-json-comments
+1658 silly ADD node_modules/pino-pretty/node_modules/pino-abstract-transport
+1659 silly ADD node_modules/pino-abstract-transport
+1660 silly ADD node_modules/pino
+1661 silly ADD node_modules/picomatch
+1662 silly ADD node_modules/picocolors
+1663 silly ADD node_modules/pgpass
+1664 silly ADD node_modules/pg-types
+1665 silly ADD node_modules/pg-protocol
+1666 silly ADD node_modules/pg-pool
+1667 silly ADD node_modules/pg-int8
+1668 silly ADD node_modules/pg-connection-string
+1669 silly ADD node_modules/pg-cloudflare
+1670 silly ADD node_modules/pg
+1671 silly ADD node_modules/perfect-debounce
+1672 silly ADD node_modules/pathval
+1673 silly ADD node_modules/pathe
+1674 silly ADD node_modules/path-scurry
+1675 silly ADD node_modules/path-key
+1676 silly ADD node_modules/path-is-absolute
+1677 silly ADD node_modules/path-exists
+1678 silly ADD node_modules/parent-module
+1679 silly ADD node_modules/p-locate
+1680 silly ADD node_modules/p-limit
+1681 silly ADD node_modules/optionator
+1682 silly ADD node_modules/openapi-types
+1683 silly ADD node_modules/once
+1684 silly ADD node_modules/on-exit-leak-free
+1685 silly ADD node_modules/ohash
+1686 silly ADD node_modules/obliterator
+1687 silly ADD node_modules/object-assign
+1688 silly ADD node_modules/nypm
+1689 silly ADD node_modules/nypm/node_modules/citty
+1690 silly ADD node_modules/npmlog
+1691 silly ADD node_modules/nopt
+1692 silly ADD node_modules/node-gyp-build-optional-packages
+1693 silly ADD node_modules/node-fetch-native
+1694 silly ADD node_modules/node-fetch
+1695 silly ADD node_modules/node-addon-api
+1696 silly ADD node_modules/negotiator
+1697 silly ADD node_modules/natural-compare
+1698 silly ADD node_modules/nanoid
+1699 silly ADD node_modules/msgpackr-extract
+1700 silly ADD node_modules/msgpackr
+1701 silly ADD node_modules/ms
+1702 silly ADD node_modules/mnemonist
+1703 silly ADD node_modules/mkdirp
+1704 silly ADD node_modules/minizlib
+1705 silly ADD node_modules/minizlib/node_modules/minipass
+1706 silly ADD node_modules/minipass
+1707 silly ADD node_modules/minimist
+1708 silly ADD node_modules/minimatch
+1709 silly ADD node_modules/mime-types
+1710 silly ADD node_modules/mime-db
+1711 silly ADD node_modules/mime
+1712 silly ADD node_modules/meilisearch
+1713 silly ADD node_modules/make-dir
+1714 silly ADD node_modules/make-dir/node_modules/semver
+1715 silly ADD node_modules/magic-string
+1716 silly ADD node_modules/luxon
+1717 silly ADD node_modules/lru-cache
+1718 silly ADD node_modules/loupe
+1719 silly ADD node_modules/lodash.once
+1720 silly ADD node_modules/lodash.merge
+1721 silly ADD node_modules/lodash.isstring
+1722 silly ADD node_modules/lodash.isplainobject
+1723 silly ADD node_modules/lodash.isnumber
+1724 silly ADD node_modules/lodash.isinteger
+1725 silly ADD node_modules/lodash.isboolean
+1726 silly ADD node_modules/lodash.isarguments
+1727 silly ADD node_modules/lodash.includes
+1728 silly ADD node_modules/lodash.defaults
+1729 silly ADD node_modules/lodash
+1730 silly ADD node_modules/locate-path
+1731 silly ADD node_modules/light-my-request
+1732 silly ADD node_modules/light-my-request/node_modules/process-warning
+1733 silly ADD node_modules/levn
+1734 silly ADD node_modules/keyv
+1735 silly ADD node_modules/jws
+1736 silly ADD node_modules/jwa
+1737 silly ADD node_modules/jsonwebtoken
+1738 silly ADD node_modules/json-stable-stringify-without-jsonify
+1739 silly ADD node_modules/json-schema-traverse
+1740 silly ADD node_modules/json-schema-resolver
+1741 silly ADD node_modules/json-schema-ref-resolver
+1742 silly ADD node_modules/json-buffer
+1743 silly ADD node_modules/js-yaml
+1744 silly ADD node_modules/js-tokens
+1745 silly ADD node_modules/joycon
+1746 silly ADD node_modules/jiti
+1747 silly ADD node_modules/isexe
+1748 silly ADD node_modules/is-glob
+1749 silly ADD node_modules/is-fullwidth-code-point
+1750 silly ADD node_modules/is-extglob
+1751 silly ADD node_modules/ipaddr.js
+1752 silly ADD node_modules/ioredis
+1753 silly ADD node_modules/inherits
+1754 silly ADD node_modules/inflight
+1755 silly ADD node_modules/imurmurhash
+1756 silly ADD node_modules/import-fresh
+1757 silly ADD node_modules/ignore
+1758 silly ADD node_modules/https-proxy-agent
+1759 silly ADD node_modules/http-errors
+1760 silly ADD node_modules/help-me
+1761 silly ADD node_modules/helmet
+1762 silly ADD node_modules/has-unicode
+1763 silly ADD node_modules/has-flag
+1764 silly ADD node_modules/globals
+1765 silly ADD node_modules/glob-parent
+1766 silly ADD node_modules/glob
+1767 silly ADD node_modules/glob/node_modules/minimatch
+1768 silly ADD node_modules/glob/node_modules/brace-expansion
+1769 silly ADD node_modules/glob/node_modules/balanced-match
+1770 silly ADD node_modules/giget
+1771 silly ADD node_modules/get-tsconfig
+1772 silly ADD node_modules/get-port
+1773 silly ADD node_modules/gauge
+1774 silly ADD node_modules/fs.realpath
+1775 silly ADD node_modules/fs-minipass
+1776 silly ADD node_modules/fs-minipass/node_modules/minipass
+1777 silly ADD node_modules/flatted
+1778 silly ADD node_modules/flat-cache
+1779 silly ADD node_modules/find-up
+1780 silly ADD node_modules/find-my-way
+1781 silly ADD node_modules/file-entry-cache
+1782 silly ADD node_modules/fdir
+1783 silly ADD node_modules/fastq
+1784 silly ADD node_modules/fastify-plugin
+1785 silly ADD node_modules/fastify
+1786 silly ADD node_modules/fast-uri
+1787 silly ADD node_modules/fast-safe-stringify
+1788 silly ADD node_modules/fast-querystring
+1789 silly ADD node_modules/fast-levenshtein
+1790 silly ADD node_modules/fast-json-stringify
+1791 silly ADD node_modules/fast-json-stringify/node_modules/json-schema-traverse
+1792 silly ADD node_modules/fast-json-stringify/node_modules/ajv
+1793 silly ADD node_modules/fast-json-stable-stringify
+1794 silly ADD node_modules/fast-deep-equal
+1795 silly ADD node_modules/fast-decode-uri-component
+1796 silly ADD node_modules/fast-copy
+1797 silly ADD node_modules/fast-check
+1798 silly ADD node_modules/exsolve
+1799 silly ADD node_modules/expect-type
+1800 silly ADD node_modules/esutils
+1801 silly ADD node_modules/estree-walker
+1802 silly ADD node_modules/estraverse
+1803 silly ADD node_modules/esrecurse
+1804 silly ADD node_modules/esquery
+1805 silly ADD node_modules/espree
+1806 silly ADD node_modules/eslint-visitor-keys
+1807 silly ADD node_modules/eslint-scope
+1808 silly ADD node_modules/eslint
+1809 silly ADD node_modules/escape-string-regexp
+1810 silly ADD node_modules/escape-html
+1811 silly ADD node_modules/esbuild
+1812 silly ADD node_modules/es-module-lexer
+1813 silly ADD node_modules/engine.io-parser
+1814 silly ADD node_modules/engine.io
+1815 silly ADD node_modules/engine.io/node_modules/cookie
+1816 silly ADD node_modules/end-of-stream
+1817 silly ADD node_modules/empathic
+1818 silly ADD node_modules/emoji-regex
+1819 silly ADD node_modules/effect
+1820 silly ADD node_modules/ecdsa-sig-formatter
+1821 silly ADD node_modules/dotenv
+1822 silly ADD node_modules/detect-libc
+1823 silly ADD node_modules/destr
+1824 silly ADD node_modules/dequal
+1825 silly ADD node_modules/depd
+1826 silly ADD node_modules/denque
+1827 silly ADD node_modules/delegates
+1828 silly ADD node_modules/defu
+1829 silly ADD node_modules/deepmerge-ts
+1830 silly ADD node_modules/deep-is
+1831 silly ADD node_modules/deep-eql
+1832 silly ADD node_modules/debug
+1833 silly ADD node_modules/dateformat
+1834 silly ADD node_modules/cross-spawn
+1835 silly ADD node_modules/cron-parser
+1836 silly ADD node_modules/cors
+1837 silly ADD node_modules/cookie
+1838 silly ADD node_modules/content-disposition
+1839 silly ADD node_modules/console-control-strings
+1840 silly ADD node_modules/consola
+1841 silly ADD node_modules/confbox
+1842 silly ADD node_modules/concat-map
+1843 silly ADD node_modules/colorette
+1844 silly ADD node_modules/color-support
+1845 silly ADD node_modules/color-name
+1846 silly ADD node_modules/color-convert
+1847 silly ADD node_modules/cluster-key-slot
+1848 silly ADD node_modules/citty
+1849 silly ADD node_modules/chownr
+1850 silly ADD node_modules/chokidar
+1851 silly ADD node_modules/check-error
+1852 silly ADD node_modules/chalk
+1853 silly ADD node_modules/chai
+1854 silly ADD node_modules/callsites
+1855 silly ADD node_modules/cac
+1856 silly ADD node_modules/c12
+1857 silly ADD node_modules/bull
+1858 silly ADD node_modules/buffer-equal-constant-time
+1859 silly ADD node_modules/brace-expansion
+1860 silly ADD node_modules/bcrypt
+1861 silly ADD node_modules/base64id
+1862 silly ADD node_modules/balanced-match
+1863 silly ADD node_modules/avvio
+1864 silly ADD node_modules/atomic-sleep
+1865 silly ADD node_modules/assertion-error
+1866 silly ADD node_modules/argparse
+1867 silly ADD node_modules/are-we-there-yet
+1868 silly ADD node_modules/aproba
+1869 silly ADD node_modules/ansi-styles
+1870 silly ADD node_modules/ansi-regex
+1871 silly ADD node_modules/ajv-formats
+1872 silly ADD node_modules/ajv-formats/node_modules/json-schema-traverse
+1873 silly ADD node_modules/ajv-formats/node_modules/ajv
+1874 silly ADD node_modules/ajv
+1875 silly ADD node_modules/agent-base
+1876 silly ADD node_modules/acorn-jsx
+1877 silly ADD node_modules/acorn
+1878 silly ADD node_modules/accepts
+1879 silly ADD node_modules/abstract-logging
+1880 silly ADD node_modules/abbrev
+1881 silly ADD node_modules/@vitest/utils
+1882 silly ADD node_modules/@vitest/spy
+1883 silly ADD node_modules/@vitest/snapshot
+1884 silly ADD node_modules/@vitest/runner
+1885 silly ADD node_modules/@vitest/pretty-format
+1886 silly ADD node_modules/@vitest/mocker
+1887 silly ADD node_modules/@vitest/expect
+1888 silly ADD node_modules/@types/ws
+1889 silly ADD node_modules/@types/node
+1890 silly ADD node_modules/@types/ms
+1891 silly ADD node_modules/@types/jsonwebtoken
+1892 silly ADD node_modules/@types/json-schema
+1893 silly ADD node_modules/@types/estree
+1894 silly ADD node_modules/@types/deep-eql
+1895 silly ADD node_modules/@types/cors
+1896 silly ADD node_modules/@types/chai
+1897 silly ADD node_modules/@types/bcrypt
+1898 silly ADD node_modules/@standard-schema/spec
+1899 silly ADD node_modules/@socket.io/component-emitter
+1900 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+1901 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+1902 silly ADD node_modules/@prisma/get-platform
+1903 silly ADD node_modules/@prisma/fetch-engine
+1904 silly ADD node_modules/@prisma/engines-version
+1905 silly ADD node_modules/@prisma/engines
+1906 silly ADD node_modules/@prisma/debug
+1907 silly ADD node_modules/@prisma/config
+1908 silly ADD node_modules/@prisma/client
+1909 silly ADD node_modules/@pinojs/redact
+1910 silly ADD node_modules/@msgpackr-extract/msgpackr-extract-win32-x64
+1911 silly ADD node_modules/@mapbox/node-pre-gyp
+1912 silly ADD node_modules/@lukeed/ms
+1913 silly ADD node_modules/@jridgewell/sourcemap-codec
+1914 silly ADD node_modules/@ioredis/commands
+1915 silly ADD node_modules/@humanwhocodes/retry
+1916 silly ADD node_modules/@humanwhocodes/module-importer
+1917 silly ADD node_modules/@humanfs/types
+1918 silly ADD node_modules/@humanfs/node
+1919 silly ADD node_modules/@humanfs/core
+1920 silly ADD node_modules/@fastify/swagger-ui
+1921 silly ADD node_modules/@fastify/swagger
+1922 silly ADD node_modules/@fastify/static
+1923 silly ADD node_modules/@fastify/send
+1924 silly ADD node_modules/@fastify/rate-limit
+1925 silly ADD node_modules/@fastify/proxy-addr
+1926 silly ADD node_modules/@fastify/merge-json-schemas
+1927 silly ADD node_modules/@fastify/helmet
+1928 silly ADD node_modules/@fastify/forwarded
+1929 silly ADD node_modules/@fastify/fast-json-stringify-compiler
+1930 silly ADD node_modules/@fastify/error
+1931 silly ADD node_modules/@fastify/cors
+1932 silly ADD node_modules/@fastify/ajv-compiler
+1933 silly ADD node_modules/@fastify/ajv-compiler/node_modules/json-schema-traverse
+1934 silly ADD node_modules/@fastify/ajv-compiler/node_modules/ajv
+1935 silly ADD node_modules/@fastify/accept-negotiator
+1936 silly ADD node_modules/@eslint/plugin-kit
+1937 silly ADD node_modules/@eslint/object-schema
+1938 silly ADD node_modules/@eslint/js
+1939 silly ADD node_modules/@eslint/eslintrc
+1940 silly ADD node_modules/@eslint/core
+1941 silly ADD node_modules/@eslint/config-helpers
+1942 silly ADD node_modules/@eslint/config-array
+1943 silly ADD node_modules/@eslint-community/regexpp
+1944 silly ADD node_modules/@eslint-community/eslint-utils
+1945 silly ADD node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys
+1946 silly ADD node_modules/@esbuild/win32-x64
+1947 verbose cwd C:\Users\thiaw\Céréalink SN\backend
+1948 verbose os Windows_NT 10.0.22631
+1949 verbose node v24.15.0
+1950 verbose npm  v11.12.1
+1951 verbose exit 0
+1952 info ok

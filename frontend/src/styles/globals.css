@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f8f4ea;
+  color: #172118;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8f4ea;
+  color: #172118;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.champ {
+  width: 100%;
+  border: 1px solid #d8ceb8;
+  border-radius: 8px;
+  background: white;
+  padding: 0.75rem 0.85rem;
+  outline: none;
+}
+
+.champ:focus {
+  border-color: #1f7a3a;
+  box-shadow: 0 0 0 3px rgba(31, 122, 58, 0.12);
+}
+

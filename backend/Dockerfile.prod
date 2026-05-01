@@ -1,0 +1,19 @@
+FROM node:22-alpine AS dependances
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+
+FROM dependances AS construction
+COPY . .
+RUN npx prisma generate && npm run build
+
+FROM node:22-alpine AS production
+ENV NODE_ENV=production
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci --omit=dev
+COPY --from=construction /app/dist ./dist
+COPY --from=construction /app/prisma ./prisma
+COPY --from=construction /app/node_modules/.prisma ./node_modules/.prisma
+EXPOSE 4000
+CMD ["sh", "-c", "npx prisma migrate deploy && node dist/src/serveur.js"]

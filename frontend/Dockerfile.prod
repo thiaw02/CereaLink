@@ -1,0 +1,18 @@
+FROM node:22-alpine AS dependances
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+
+FROM dependances AS construction
+COPY . .
+RUN npm run build
+
+FROM node:22-alpine AS production
+ENV NODE_ENV=production
+WORKDIR /app
+COPY --from=construction /app/.next/standalone ./
+COPY --from=construction /app/.next/static ./.next/static
+COPY --from=construction /app/public ./public
+EXPOSE 3000
+CMD ["node", "server.js"]
+
